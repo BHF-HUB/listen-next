@@ -361,8 +361,8 @@
    "now_since": null
   },
   "39999": {
-   "best": "hold",
-   "now_since": null
+   "best": "now",
+   "now_since": "2026-11-30T13:47:48.693293+00:00"
   },
   "34066798": {
    "best": "now",
