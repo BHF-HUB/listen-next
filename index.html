@@ -104,6 +104,7 @@
       <option value="best">Best bet</option>
       <option value="wait">Shortest wait</option>
       <option value="added">Recently added</option>
+      <option value="rating">Highest rated</option>
       <option value="title">Title</option>
     </select>
   </div>
@@ -159,6 +160,7 @@ function sorted(list) {
     best: (a, b) => (RANK[a.best] - RANK[b.best]) || (minWait(a) - minWait(b)) || a.title.localeCompare(b.title),
     wait: (a, b) => (minWait(a) - minWait(b)) || a.title.localeCompare(b.title),
     added: (a, b) => new Date(b.date_added || 0) - new Date(a.date_added || 0),
+    rating: (a, b) => (Number(b.avg_rating) || 0) - (Number(a.avg_rating) || 0),
     title: (a, b) => a.title.localeCompare(b.title),
   }[s];
   return [...list].sort(by);
@@ -233,7 +235,7 @@ function card(b) {
     <a href="${esc(b.goodreads_url)}" target="_blank" rel="noopener">${cover}</a>
     <div>
       <h2 class="title"><a href="${esc(b.goodreads_url)}" target="_blank" rel="noopener">${esc(b.title)}</a>${isNew(b) ? '<span class="new">NEW</span>' : ""}</h2>
-      <div class="author">${esc(b.author)}</div>
+      <div class="author">${esc(b.author)}${Number(b.avg_rating) ? ` · <span style="color:var(--hold)" title="Goodreads average rating">★ ${Number(b.avg_rating).toFixed(2)}</span>` : ""}</div>
       <div class="rows">${rows.join("")}</div>
       ${friends}
     </div>
