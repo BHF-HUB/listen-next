@@ -160,7 +160,7 @@ function sorted(list) {
     best: (a, b) => (RANK[a.best] - RANK[b.best]) || (minWait(a) - minWait(b)) || a.title.localeCompare(b.title),
     wait: (a, b) => (minWait(a) - minWait(b)) || a.title.localeCompare(b.title),
     added: (a, b) => new Date(b.date_added || 0) - new Date(a.date_added || 0),
-    rating: (a, b) => ratingNum(b) - ratingNum(a),,
+    rating: (a, b) => ratingNum(b) - ratingNum(a),
     title: (a, b) => a.title.localeCompare(b.title),
   }[s];
   return [...list].sort(by);
