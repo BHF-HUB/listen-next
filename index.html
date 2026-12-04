@@ -226,7 +226,15 @@ function ratingHtml(b) {
   const narr = Number(a.narration_rating) ? ` · narration ${Number(a.narration_rating).toFixed(1)}` : "";
   return ` · <span style="color:var(--hold)" title="Audible listener rating">★ ${r.toFixed(1)}</span> <span style="font-size:12px">(${count} on Audible${narr})</span>`;
 }
-function ratingNum(b) { return Number(b.avg_rating) || Number(((b.buy || {}).audible || {}).rating) || 0; }
+function ratingNum(b) {
+  // Weighted rating: books with few ratings are pulled toward a typical 4.5,
+  // so a 5.0 from a single listener doesn't outrank a 4.9 from thousands.
+  if (Number(b.avg_rating)) return Number(b.avg_rating);
+  const a = (b.buy || {}).audible || {}, r = Number(a.rating), n = Number(a.rating_count) || 0;
+  if (!r) return 0;
+  const m = 500, typical = 4.5;
+  return (n * r + m * typical) / (n + m);
+}
 
 function westwoodPill(b) {
   const title = b.title.split(":")[0].trim();
