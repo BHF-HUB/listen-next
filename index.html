@@ -160,7 +160,7 @@ function sorted(list) {
     best: (a, b) => (RANK[a.best] - RANK[b.best]) || (minWait(a) - minWait(b)) || a.title.localeCompare(b.title),
     wait: (a, b) => (minWait(a) - minWait(b)) || a.title.localeCompare(b.title),
     added: (a, b) => new Date(b.date_added || 0) - new Date(a.date_added || 0),
-    rating: (a, b) => (Number(b.avg_rating) || 0) - (Number(a.avg_rating) || 0),
+    rating: (a, b) => ratingNum(b) - ratingNum(a),,
     title: (a, b) => a.title.localeCompare(b.title),
   }[s];
   return [...list].sort(by);
@@ -216,6 +216,18 @@ function friendHtml(f) {
   return `<details class="friend"><summary><span class="avatar">${esc(initials)}</span><strong>${esc(f.name)}</strong> ${stars}</summary>${body}</details>`;
 }
 
+function ratingHtml(b) {
+  const gr = Number(b.avg_rating), a = (b.buy && b.buy.audible) || {};
+  if (gr) return ` · <span style="color:var(--hold)" title="Goodreads average rating">★ ${gr.toFixed(2)}</span>`;
+  const r = Number(a.rating);
+  if (!r) return "";
+  const n = Number(a.rating_count) || 0;
+  const count = n >= 1000 ? `${Math.round(n / 1000)}K` : n;
+  const narr = Number(a.narration_rating) ? ` · narration ${Number(a.narration_rating).toFixed(1)}` : "";
+  return ` · <span style="color:var(--hold)" title="Audible listener rating">★ ${r.toFixed(1)}</span> <span style="font-size:12px">(${count} on Audible${narr})</span>`;
+}
+function ratingNum(b) { return Number(b.avg_rating) || Number(((b.buy || {}).audible || {}).rating) || 0; }
+
 function isNew(b) {
   return b.available_since && (Date.now() - new Date(b.available_since)) < 7 * 864e5;
 }
@@ -235,7 +247,7 @@ function card(b) {
     <a href="${esc(b.goodreads_url)}" target="_blank" rel="noopener">${cover}</a>
     <div>
       <h2 class="title"><a href="${esc(b.goodreads_url)}" target="_blank" rel="noopener">${esc(b.title)}</a>${isNew(b) ? '<span class="new">NEW</span>' : ""}</h2>
-      <div class="author">${esc(b.author)}${Number(b.avg_rating) ? ` · <span style="color:var(--hold)" title="Goodreads average rating">★ ${Number(b.avg_rating).toFixed(2)}</span>` : ""}</div>
+      <div class="author">${esc(b.author)}${ratingHtml(b)}</div>
       <div class="rows">${rows.join("")}</div>
       ${friends}
     </div>
