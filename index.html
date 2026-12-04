@@ -115,7 +115,7 @@
 
 <script>
 const FILTERS = [
-  ["all", "All"], ["now", "Borrow now"], ["hold", "Waitlist"], ["buy", "Buy only"],
+  ["all", "All"], ["now", "Borrow now"], ["hold", "Waitlist"],
   ["friends", "Friends read"], ["none", "Not found"],
 ];
 const RANK = { now: 0, hold: 1, buy: 2, none: 3 };
@@ -228,6 +228,13 @@ function ratingHtml(b) {
 }
 function ratingNum(b) { return Number(b.avg_rating) || Number(((b.buy || {}).audible || {}).rating) || 0; }
 
+function westwoodPill(b) {
+  const title = b.title.split(":")[0].trim();
+  const last = (b.author || "").trim().split(/\s+/).pop() || "";
+  const q = encodeURIComponent(`${title} ${last}`.trim());
+  return `<a class="pill none" href="https://westwood.minlib.net/Search/Results?lookfor=${q}&searchIndex=Keyword" target="_blank" rel="noopener">Westwood catalog ↗</a>`;
+}
+
 function isNew(b) {
   return b.available_since && (Date.now() - new Date(b.available_since)) < 7 * 864e5;
 }
@@ -240,8 +247,7 @@ function card(b) {
   if (b.libby.length) rows.push(`<div class="row"><span class="src">Libby</span><div class="pills">${b.libby.map(libbyPill).join("")}</div></div>`);
   const hp = hooplaPill(b.hoopla);
   if (hp) rows.push(`<div class="row"><span class="src">Hoopla</span><div class="pills">${hp}</div></div>`);
-  const bp = buyPills(b.buy);
-  if (bp) rows.push(`<div class="row"><span class="src">Buy</span><div class="pills">${bp}</div></div>`);
+  rows.push(`<div class="row"><span class="src">Print</span><div class="pills">${westwoodPill(b)}</div></div>`);
   const friends = b.friends && b.friends.length ? `<div class="friends">${b.friends.map(friendHtml).join("")}</div>` : "";
   return `<article class="book">
     <a href="${esc(b.goodreads_url)}" target="_blank" rel="noopener">${cover}</a>
@@ -285,6 +291,7 @@ async function load() {
     const r = await fetch(`data.json?t=${Date.now()}`, { cache: "no-store" });
     if (!r.ok) throw new Error(r.status);
     DATA = await r.json();
+    DATA.books.forEach((b) => { if (b.best === "buy") b.best = "none"; });
     render();
   } catch (e) {
     $("#main").innerHTML = `<div class="empty">Couldn't load data.json yet. The first sync may still be running.</div>`;
