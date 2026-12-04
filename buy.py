@@ -14,7 +14,7 @@ def audible_lookup(title, author):
         "num_results": 10,
         "products_sort_by": "Relevance",
         # product_desc is what makes Audible include each product's title
-        "response_groups": "contributors,product_attrs,product_desc,price",
+        "response_groups": "contributors,product_attrs,product_desc,price,rating",
     })
     if r.status_code != 200:
         raise RuntimeError(f"Audible HTTP {r.status_code}")
@@ -36,7 +36,13 @@ def audible_lookup(title, author):
             amount = round(float(price[k]["base"]), 2)
             break
     asin = p.get("asin")
+    rating = p.get("rating") or {}
+    overall = rating.get("overall_distribution") or {}
+    perf = rating.get("performance_distribution") or {}
     return {
+        "rating": overall.get("display_average_rating") or overall.get("average_rating"),
+        "rating_count": overall.get("num_ratings"),
+        "narration_rating": perf.get("display_average_rating") or perf.get("average_rating"),
         "asin": asin,
         "price": amount,
         "currency": ((price.get("list_price") or {}).get("currency_code") or "USD"),
