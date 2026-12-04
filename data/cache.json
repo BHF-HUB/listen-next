@@ -1055,6 +1055,14 @@
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=If%20You%20Tell%20olsen&scope=everything&type=direct"
    }
+  },
+  "54785515": {
+   "checked": "2026-12-04T03:42:23.811797+00:00",
+   "result": {
+    "status": "available",
+    "title_id": "13978365",
+    "url": "https://www.hoopladigital.com/title/13978365"
+   }
   }
  },
  "audible": {
@@ -3002,6 +3010,19 @@
      "Karen Peakes"
     ],
     "runtime_min": 634
+   }
+  },
+  "54785515": {
+   "checked": "2026-12-04T03:42:24.032133+00:00",
+   "result": {
+    "asin": "1250834384",
+    "price": 18.1,
+    "currency": "USD",
+    "url": "https://www.audible.com/pd/1250834384",
+    "narrators": [
+     "Oliver Burkeman"
+    ],
+    "runtime_min": 373
    }
   }
  }
