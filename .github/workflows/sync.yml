@@ -53,19 +53,6 @@ jobs:
 
       - run: pip install -r requirements.txt
       
-      - name: Check Westwood catalog access
-        run: |
-          set +e
-          curl -sSL -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36" \
-            -o ww.html -w "status=%{http_code} final_url=%{url_effective}\n" \
-            "https://westwood.minlib.net/Search/Results?lookfor=project+hail+mary+weir&searchIndex=Keyword"
-          echo "page size: $(wc -c < ww.html) bytes"
-          grep -o '<title>[^<]*' ww.html | head -1
-          echo "status labels: $(grep -c 'related-manifestation-shelf-status' ww.html)"
-          grep -o 'related-manifestation-shelf-status[^<]*' ww.html | head -10
-          grep -io 'captcha\|access denied\|blocked' ww.html | sort | uniq -c
-          exit 0
-      
       - name: Sync Goodreads, Libby, Hoopla, Audible
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
