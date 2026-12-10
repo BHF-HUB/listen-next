@@ -1067,10 +1067,10 @@
  },
  "audible": {
   "35900387": {
-   "checked": "2026-12-08T13:42:48.927612+00:00",
+   "checked": "2026-12-10T14:17:02.129431+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 68384,
+    "rating_count": 68391,
     "narration_rating": "4.8",
     "asin": "B06XYT3G6M",
     "price": 18.9,
@@ -1083,10 +1083,10 @@
    }
   },
   "240019977": {
-   "checked": "2026-12-08T13:42:49.421359+00:00",
+   "checked": "2026-12-10T14:17:02.628077+00:00",
    "result": {
-    "rating": "4.7",
-    "rating_count": 79,
+    "rating": "4.6",
+    "rating_count": 82,
     "narration_rating": "4.8",
     "asin": "B0FRB517N7",
     "price": 18.74,
@@ -1099,10 +1099,10 @@
    }
   },
   "250343103": {
-   "checked": "2026-12-08T13:42:49.924937+00:00",
+   "checked": "2026-12-10T14:17:03.117529+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 300,
+    "rating_count": 334,
     "narration_rating": "4.8",
     "asin": "B0GS4RQDSY",
     "price": 27.4,
@@ -1118,10 +1118,10 @@
    }
   },
   "243647823": {
-   "checked": "2026-12-08T13:42:50.422150+00:00",
+   "checked": "2026-12-10T14:17:03.680575+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 36394,
+    "rating_count": 36397,
     "narration_rating": "4.8",
     "asin": "B07MBBHPQ5",
     "price": 29.69,
@@ -1135,10 +1135,10 @@
    }
   },
   "58438537": {
-   "checked": "2026-12-08T13:42:50.926231+00:00",
+   "checked": "2026-12-10T14:17:04.128586+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 7261,
+    "rating_count": 7269,
     "narration_rating": "4.9",
     "asin": "1797118811",
     "price": 19.49,
@@ -1151,7 +1151,7 @@
    }
   },
   "59903149": {
-   "checked": "2026-12-08T13:42:51.439031+00:00",
+   "checked": "2026-12-10T14:17:04.665140+00:00",
    "result": {
     "rating": "4.9",
     "rating_count": 492,
@@ -1167,10 +1167,10 @@
    }
   },
   "222476127": {
-   "checked": "2026-12-08T13:42:51.925634+00:00",
+   "checked": "2026-12-10T14:17:05.192744+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 729,
+    "rating_count": 737,
     "narration_rating": "4.7",
     "asin": "B0FXJ5LPPT",
     "price": 22.5,
@@ -1185,10 +1185,10 @@
    }
   },
   "248116509": {
-   "checked": "2026-12-08T13:42:52.423930+00:00",
+   "checked": "2026-12-10T14:17:05.621475+00:00",
    "result": {
     "rating": "4.4",
-    "rating_count": 1019,
+    "rating_count": 1048,
     "narration_rating": "4.6",
     "asin": "B0GNPF41M5",
     "price": 29.69,
@@ -1201,11 +1201,11 @@
    }
   },
   "244969690": {
-   "checked": "2026-12-08T13:42:52.926543+00:00",
+   "checked": "2026-12-10T14:17:06.125446+00:00",
    "result": {
     "rating": "4.2",
-    "rating_count": 256,
-    "narration_rating": "4.6",
+    "rating_count": 267,
+    "narration_rating": "4.5",
     "asin": "B0GG157NSJ",
     "price": 20.79,
     "currency": "USD",
@@ -1217,10 +1217,10 @@
    }
   },
   "242082631": {
-   "checked": "2026-12-08T13:42:53.426236+00:00",
+   "checked": "2026-12-10T14:17:06.626834+00:00",
    "result": {
     "rating": "4.0",
-    "rating_count": 2196,
+    "rating_count": 2209,
     "narration_rating": "4.3",
     "asin": "B0FSTD8QBZ",
     "price": 20.79,
@@ -1233,10 +1233,10 @@
    }
   },
   "242975253": {
-   "checked": "2026-12-08T13:42:53.924546+00:00",
+   "checked": "2026-12-10T14:17:07.123920+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 219,
+    "rating_count": 221,
     "narration_rating": "4.7",
     "asin": "B0FXHPWHPY",
     "price": 11.24,
@@ -1249,10 +1249,10 @@
    }
   },
   "242977911": {
-   "checked": "2026-12-08T13:42:54.426830+00:00",
+   "checked": "2026-12-10T14:17:07.636475+00:00",
    "result": {
     "rating": "4.1",
-    "rating_count": 341,
+    "rating_count": 343,
     "narration_rating": "4.1",
     "asin": "B0FXHPTZV7",
     "price": 20.24,
@@ -1267,10 +1267,10 @@
    }
   },
   "246462348": {
-   "checked": "2026-12-08T13:42:54.917609+00:00",
+   "checked": "2026-12-10T14:17:08.137124+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 39,
+    "rating_count": 42,
     "narration_rating": "4.8",
     "asin": "B0GGCK5LY2",
     "price": 26.45,
@@ -1283,11 +1283,11 @@
    }
   },
   "246254464": {
-   "checked": "2026-12-08T13:42:55.749423+00:00",
+   "checked": "2026-12-10T14:17:09.086508+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 44,
-    "narration_rating": "4.7",
+    "rating_count": 46,
+    "narration_rating": "4.6",
     "asin": "B0GM51Y9TB",
     "price": 21.6,
     "currency": "USD",
@@ -1299,7 +1299,7 @@
    }
   },
   "179272908": {
-   "checked": "2026-12-08T13:42:56.324878+00:00",
+   "checked": "2026-12-10T14:17:09.692099+00:00",
    "result": {
     "rating": "4.3",
     "rating_count": 72,
@@ -1315,10 +1315,10 @@
    }
   },
   "245670591": {
-   "checked": "2026-12-08T13:42:56.787524+00:00",
+   "checked": "2026-12-10T14:17:10.175839+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 3509,
+    "rating_count": 3602,
     "narration_rating": "4.7",
     "asin": "B0GFZMP7D6",
     "price": 25.2,
@@ -1334,7 +1334,7 @@
    }
   },
   "76401": {
-   "checked": "2026-12-08T13:42:57.308468+00:00",
+   "checked": "2026-12-10T14:17:12.273823+00:00",
    "result": {
     "rating": "4.7",
     "rating_count": 5698,
@@ -1350,10 +1350,10 @@
    }
   },
   "222794853": {
-   "checked": "2026-12-08T13:42:57.911344+00:00",
+   "checked": "2026-12-10T14:17:12.934130+00:00",
    "result": {
     "rating": "4.3",
-    "rating_count": 1247,
+    "rating_count": 1250,
     "narration_rating": "4.5",
     "asin": "B0DYLHRQGN",
     "price": 20.48,
@@ -1367,10 +1367,10 @@
    }
   },
   "242376245": {
-   "checked": "2026-12-08T13:42:58.438406+00:00",
+   "checked": "2026-12-10T14:17:13.463623+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 41460,
+    "rating_count": 41625,
     "narration_rating": "4.9",
     "asin": "B0FTT6KFKR",
     "price": 22.49,
@@ -1383,10 +1383,10 @@
    }
   },
   "243319819": {
-   "checked": "2026-12-08T13:42:58.922699+00:00",
+   "checked": "2026-12-10T14:17:13.918215+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 209,
+    "rating_count": 212,
     "narration_rating": "4.7",
     "asin": "B0FY513MWG",
     "price": 20.7,
@@ -1399,10 +1399,10 @@
    }
   },
   "182733784": {
-   "checked": "2026-12-08T13:42:59.429130+00:00",
+   "checked": "2026-12-10T14:17:14.418834+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 5919,
+    "rating_count": 5920,
     "narration_rating": "4.6",
     "asin": "B0CF6R3R7W",
     "price": 20.25,
@@ -1415,7 +1415,7 @@
    }
   },
   "54063343": {
-   "checked": "2026-12-08T13:43:00.300763+00:00",
+   "checked": "2026-12-10T14:17:14.928678+00:00",
    "result": {
     "rating": "4.3",
     "rating_count": 2013,
@@ -1441,7 +1441,7 @@
    }
   },
   "58464584": {
-   "checked": "2026-12-08T13:43:00.876190+00:00",
+   "checked": "2026-12-10T14:17:15.550694+00:00",
    "result": {
     "rating": "4.9",
     "rating_count": 298,
@@ -1457,10 +1457,10 @@
    }
   },
   "243596291": {
-   "checked": "2026-12-08T13:43:01.386780+00:00",
+   "checked": "2026-12-10T14:17:16.114091+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 1048,
+    "rating_count": 1083,
     "narration_rating": "4.7",
     "asin": "B0GTMTNVXQ",
     "price": 20.96,
@@ -1474,10 +1474,10 @@
    }
   },
   "244942030": {
-   "checked": "2026-12-08T13:43:01.917938+00:00",
+   "checked": "2026-12-10T14:17:16.538960+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 1057,
+    "rating_count": 1068,
     "narration_rating": "4.9",
     "asin": "B0F2P9CS36",
     "price": 21.25,
@@ -1493,10 +1493,10 @@
    }
   },
   "223641004": {
-   "checked": "2026-12-08T13:43:02.401446+00:00",
+   "checked": "2026-12-10T14:17:17.043398+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 2294,
+    "rating_count": 2356,
     "narration_rating": "4.8",
     "asin": "B0GGMXVF99",
     "price": 27.0,
@@ -1510,10 +1510,10 @@
    }
   },
   "214151487": {
-   "checked": "2026-12-08T13:43:02.880260+00:00",
+   "checked": "2026-12-10T14:17:17.563354+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 773,
+    "rating_count": 778,
     "narration_rating": "4.8",
     "asin": "B0D684VBMC",
     "price": 19.49,
@@ -1528,10 +1528,10 @@
    }
   },
   "251180410": {
-   "checked": "2026-12-08T13:43:03.401621+00:00",
+   "checked": "2026-12-10T14:17:18.061929+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 47439,
+    "rating_count": 47443,
     "narration_rating": "4.8",
     "asin": "B01E08EG84",
     "price": 22.5,
@@ -1544,10 +1544,10 @@
    }
   },
   "214151359": {
-   "checked": "2026-12-08T13:43:03.884530+00:00",
+   "checked": "2026-12-10T14:17:18.548485+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 534,
+    "rating_count": 535,
     "narration_rating": "4.7",
     "asin": "B0D685F224",
     "price": 20.24,
@@ -1561,10 +1561,10 @@
    }
   },
   "244962264": {
-   "checked": "2026-12-08T13:43:04.388485+00:00",
+   "checked": "2026-12-10T14:17:19.042372+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 60801,
+    "rating_count": 60821,
     "narration_rating": "4.9",
     "asin": "B0C4Q8SZRW",
     "price": 24.74,
@@ -1578,10 +1578,10 @@
    }
   },
   "63880836": {
-   "checked": "2026-12-08T13:43:04.912508+00:00",
+   "checked": "2026-12-10T14:17:19.814124+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 431,
+    "rating_count": 432,
     "narration_rating": "4.5",
     "asin": "B0C2JDVYV7",
     "price": 21.69,
@@ -1594,10 +1594,10 @@
    }
   },
   "240019805": {
-   "checked": "2026-12-08T13:43:05.418929+00:00",
+   "checked": "2026-12-10T14:17:20.288059+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 56,
+    "rating_count": 57,
     "narration_rating": "4.7",
     "asin": "B0FP3VKX27",
     "price": 25.98,
@@ -1610,10 +1610,10 @@
    }
   },
   "244206039": {
-   "checked": "2026-12-08T13:43:05.879021+00:00",
+   "checked": "2026-12-10T14:17:20.783771+00:00",
    "result": {
-    "rating": "4.7",
-    "rating_count": 711,
+    "rating": "4.6",
+    "rating_count": 722,
     "narration_rating": "4.7",
     "asin": "B0G38F6328",
     "price": 21.6,
@@ -1626,10 +1626,10 @@
    }
   },
   "56783258": {
-   "checked": "2026-12-08T13:43:06.376553+00:00",
+   "checked": "2026-12-10T14:17:21.676702+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 9650,
+    "rating_count": 9652,
     "narration_rating": "4.8",
     "asin": "1797128531",
     "price": 22.49,
@@ -1643,10 +1643,10 @@
    }
   },
   "242693052": {
-   "checked": "2026-12-08T13:43:06.883387+00:00",
+   "checked": "2026-12-10T14:17:23.005694+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 12712,
+    "rating_count": 12801,
     "narration_rating": "4.5",
     "asin": "B0FWG3S57F",
     "price": 26.09,
@@ -1659,7 +1659,7 @@
    }
   },
   "187117": {
-   "checked": "2026-12-08T13:43:07.390736+00:00",
+   "checked": "2026-12-10T14:17:23.514983+00:00",
    "result": {
     "rating": "4.5",
     "rating_count": 706,
@@ -1675,7 +1675,7 @@
    }
   },
   "61964751": {
-   "checked": "2026-12-08T13:43:07.884323+00:00",
+   "checked": "2026-12-10T14:17:24.426228+00:00",
    "result": {
     "rating": "4.5",
     "rating_count": 1188,
@@ -1692,10 +1692,10 @@
    }
   },
   "58891551": {
-   "checked": "2026-12-08T13:43:08.402942+00:00",
+   "checked": "2026-12-10T14:17:24.924785+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 832,
+    "rating_count": 833,
     "narration_rating": "4.7",
     "asin": "B09L5BN5XX",
     "price": 21.68,
@@ -1708,10 +1708,10 @@
    }
   },
   "242765313": {
-   "checked": "2026-12-08T13:43:08.893740+00:00",
+   "checked": "2026-12-10T14:17:25.463480+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 64,
+    "rating_count": 66,
     "narration_rating": "4.9",
     "asin": "B0HS8VS6RX",
     "price": 1.0,
@@ -1724,10 +1724,10 @@
    }
   },
   "21853621": {
-   "checked": "2026-12-08T13:43:09.386272+00:00",
+   "checked": "2026-12-10T14:17:25.896589+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 122705,
+    "rating_count": 122811,
     "narration_rating": "4.8",
     "asin": "B00NYBQKFQ",
     "price": 29.24,
@@ -1740,10 +1740,10 @@
    }
   },
   "235992376": {
-   "checked": "2026-12-08T13:43:09.922673+00:00",
+   "checked": "2026-12-10T14:17:26.439757+00:00",
    "result": {
     "rating": "4.4",
-    "rating_count": 214,
+    "rating_count": 217,
     "narration_rating": "4.6",
     "asin": "B0FCZQR5ZY",
     "price": 20.24,
@@ -1757,10 +1757,10 @@
    }
   },
   "219301727": {
-   "checked": "2026-12-08T13:43:10.508242+00:00",
+   "checked": "2026-12-10T14:17:27.098836+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 202,
+    "rating_count": 204,
     "narration_rating": "4.8",
     "asin": "B0DJHBWVLD",
     "price": 18.0,
@@ -1773,10 +1773,10 @@
    }
   },
   "216625366": {
-   "checked": "2026-12-08T13:43:11.299044+00:00",
+   "checked": "2026-12-10T14:17:27.907111+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 2776,
+    "rating_count": 2793,
     "narration_rating": "4.9",
     "asin": "B0DK5VVF67",
     "price": 21.16,
@@ -1790,10 +1790,10 @@
    }
   },
   "232794526": {
-   "checked": "2026-12-08T13:43:11.781164+00:00",
+   "checked": "2026-12-10T14:17:28.344622+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 3360,
+    "rating_count": 3397,
     "narration_rating": "4.7",
     "asin": "B0FBHZK5V7",
     "price": 19.8,
@@ -1806,10 +1806,10 @@
    }
   },
   "246933602": {
-   "checked": "2026-12-08T13:43:12.305001+00:00",
+   "checked": "2026-12-10T14:17:28.850070+00:00",
    "result": {
     "rating": "4.3",
-    "rating_count": 2124,
+    "rating_count": 2127,
     "narration_rating": "4.6",
     "asin": "B0DG3STL1G",
     "price": 19.8,
@@ -1822,10 +1822,10 @@
    }
   },
   "199798217": {
-   "checked": "2026-12-08T13:43:12.786301+00:00",
+   "checked": "2026-12-10T14:17:29.351540+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 4361,
+    "rating_count": 4370,
     "narration_rating": "4.8",
     "asin": "B0CLFZX676",
     "price": 19.49,
@@ -1839,10 +1839,10 @@
    }
   },
   "228820257": {
-   "checked": "2026-12-08T13:43:13.303253+00:00",
+   "checked": "2026-12-10T14:17:29.846425+00:00",
    "result": {
     "rating": "4.9",
-    "rating_count": 38333,
+    "rating_count": 38656,
     "narration_rating": "4.9",
     "asin": "B0FTBK545H",
     "price": 31.58,
@@ -1856,10 +1856,10 @@
    }
   },
   "240019823": {
-   "checked": "2026-12-08T13:43:13.795668+00:00",
+   "checked": "2026-12-10T14:17:30.837865+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 299,
+    "rating_count": 300,
     "narration_rating": "4.7",
     "asin": "B0FMLM568F",
     "price": 20.24,
@@ -1873,7 +1873,7 @@
    }
   },
   "218695909": {
-   "checked": "2026-12-08T13:43:14.303106+00:00",
+   "checked": "2026-12-10T14:17:31.345318+00:00",
    "result": {
     "rating": "4.5",
     "rating_count": 1200,
@@ -1890,7 +1890,7 @@
    }
   },
   "241126110": {
-   "checked": "2026-12-08T13:43:14.851015+00:00",
+   "checked": "2026-12-10T14:17:31.983486+00:00",
    "result": {
     "rating": "4.7",
     "rating_count": 19,
@@ -1906,10 +1906,10 @@
    }
   },
   "240077087": {
-   "checked": "2026-12-08T13:43:15.376005+00:00",
+   "checked": "2026-12-10T14:17:32.471070+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 235,
+    "rating_count": 238,
     "narration_rating": "4.7",
     "asin": "B0FMLK9QL8",
     "price": 26.09,
@@ -1922,10 +1922,10 @@
    }
   },
   "59900688": {
-   "checked": "2026-12-08T13:43:15.864914+00:00",
+   "checked": "2026-12-10T14:17:32.978582+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 4177,
+    "rating_count": 4181,
     "narration_rating": "4.8",
     "asin": "B09SJ5WRMN",
     "price": 22.5,
@@ -1938,7 +1938,7 @@
    }
   },
   "58803339": {
-   "checked": "2026-12-08T13:43:16.355800+00:00",
+   "checked": "2026-12-10T14:17:33.462364+00:00",
    "result": {
     "rating": "4.8",
     "rating_count": 3988,
@@ -1954,10 +1954,10 @@
    }
   },
   "8664353": {
-   "checked": "2026-12-08T13:43:16.859778+00:00",
+   "checked": "2026-12-10T14:17:33.990358+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 51794,
+    "rating_count": 51796,
     "narration_rating": "4.8",
     "asin": "B004BAUKFK",
     "price": 20.25,
@@ -1970,7 +1970,7 @@
    }
   },
   "235992395": {
-   "checked": "2026-12-08T13:43:17.374368+00:00",
+   "checked": "2026-12-10T14:17:34.645955+00:00",
    "result": {
     "rating": "4.1",
     "rating_count": 46,
@@ -1986,10 +1986,10 @@
    }
   },
   "55004514": {
-   "checked": "2026-12-08T13:43:17.846852+00:00",
+   "checked": "2026-12-10T14:17:35.153644+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 3825,
+    "rating_count": 3827,
     "narration_rating": "4.7",
     "asin": "1488211310",
     "price": 29.69,
@@ -2003,10 +2003,10 @@
    }
   },
   "166997": {
-   "checked": "2026-12-08T13:43:18.485048+00:00",
+   "checked": "2026-12-10T14:17:35.870336+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 5770,
+    "rating_count": 5774,
     "narration_rating": "4.6",
     "asin": "B003S7XFBI",
     "price": 17.88,
@@ -2019,10 +2019,10 @@
    }
   },
   "57429914": {
-   "checked": "2026-12-08T13:43:19.221069+00:00",
+   "checked": "2026-12-10T14:17:36.593043+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 5713,
+    "rating_count": 5714,
     "narration_rating": "4.4",
     "asin": "1713614731",
     "price": 22.77,
@@ -2036,7 +2036,7 @@
    }
   },
   "201794912": {
-   "checked": "2026-12-08T13:43:20.031978+00:00",
+   "checked": "2026-12-10T14:17:37.382779+00:00",
    "result": {
     "rating": "4.5",
     "rating_count": 502,
@@ -2053,10 +2053,10 @@
    }
   },
   "232209360": {
-   "checked": "2026-12-08T13:43:20.541358+00:00",
+   "checked": "2026-12-10T14:17:37.878996+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 1589,
+    "rating_count": 1592,
     "narration_rating": "4.2",
     "asin": "B0FW6QM4B7",
     "price": 20.73,
@@ -2069,7 +2069,7 @@
    }
   },
   "237693020": {
-   "checked": "2026-12-08T13:43:21.036372+00:00",
+   "checked": "2026-12-10T14:17:38.368751+00:00",
    "result": {
     "rating": "4.7",
     "rating_count": 206,
@@ -2092,10 +2092,10 @@
    }
   },
   "33413128": {
-   "checked": "2026-12-08T13:43:21.562365+00:00",
+   "checked": "2026-12-10T14:17:38.911677+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 19438,
+    "rating_count": 19447,
     "narration_rating": "4.7",
     "asin": "B06XH9B3TH",
     "price": 23.61,
@@ -2108,10 +2108,10 @@
    }
   },
   "49127718": {
-   "checked": "2026-12-08T13:43:22.046425+00:00",
+   "checked": "2026-12-10T14:17:39.378267+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 28802,
+    "rating_count": 28809,
     "narration_rating": "4.7",
     "asin": "1797105833",
     "price": 19.49,
@@ -2124,10 +2124,10 @@
    }
   },
   "235260861": {
-   "checked": "2026-12-08T13:43:22.548183+00:00",
+   "checked": "2026-12-10T14:17:39.930407+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 1339,
+    "rating_count": 1356,
     "narration_rating": "4.8",
     "asin": "B0FXHPQRT8",
     "price": 22.49,
@@ -2140,10 +2140,10 @@
    }
   },
   "222376836": {
-   "checked": "2026-12-08T13:43:23.005995+00:00",
+   "checked": "2026-12-10T14:17:40.357782+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 1057,
+    "rating_count": 1068,
     "narration_rating": "4.9",
     "asin": "B0F2P9CS36",
     "price": 21.25,
@@ -2159,7 +2159,7 @@
    }
   },
   "235699977": {
-   "checked": "2026-12-08T13:43:23.608834+00:00",
+   "checked": "2026-12-10T14:17:41.039320+00:00",
    "result": {
     "rating": "4.4",
     "rating_count": 46,
@@ -2176,7 +2176,7 @@
    }
   },
   "25893693": {
-   "checked": "2026-12-08T13:43:24.099295+00:00",
+   "checked": "2026-12-10T14:17:41.542155+00:00",
    "result": {
     "rating": "4.7",
     "rating_count": 22378,
@@ -2195,10 +2195,10 @@
    }
   },
   "40097951": {
-   "checked": "2026-12-08T13:43:24.596209+00:00",
+   "checked": "2026-12-10T14:17:42.040420+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 91038,
+    "rating_count": 91074,
     "narration_rating": "4.7",
     "asin": "1250317533",
     "price": 20.24,
@@ -2212,10 +2212,10 @@
    }
   },
   "18774964": {
-   "checked": "2026-12-08T13:43:25.093356+00:00",
+   "checked": "2026-12-10T14:17:42.565383+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 22137,
+    "rating_count": 22142,
     "narration_rating": "4.9",
     "asin": "1797108263",
     "price": 19.49,
@@ -2228,10 +2228,10 @@
    }
   },
   "241126800": {
-   "checked": "2026-12-08T13:43:25.595078+00:00",
+   "checked": "2026-12-10T14:17:43.063682+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 4589,
+    "rating_count": 4619,
     "narration_rating": "4.8",
     "asin": "B0FSLJ7L9R",
     "price": 23.4,
@@ -2245,10 +2245,10 @@
    }
   },
   "233717140": {
-   "checked": "2026-12-08T13:43:26.099691+00:00",
+   "checked": "2026-12-10T14:17:43.540012+00:00",
    "result": {
     "rating": "4.4",
-    "rating_count": 1147,
+    "rating_count": 1170,
     "narration_rating": "4.7",
     "asin": "B0F9QY33Y3",
     "price": 19.8,
@@ -2261,7 +2261,7 @@
    }
   },
   "22929586": {
-   "checked": "2026-12-08T13:43:26.605201+00:00",
+   "checked": "2026-12-10T14:17:44.052753+00:00",
    "result": {
     "rating": "4.2",
     "rating_count": 401,
@@ -2282,10 +2282,10 @@
    }
   },
   "52439531": {
-   "checked": "2026-12-08T13:43:27.172537+00:00",
+   "checked": "2026-12-10T14:17:44.641544+00:00",
    "result": {
     "rating": "4.4",
-    "rating_count": 6225,
+    "rating_count": 6228,
     "narration_rating": "4.4",
     "asin": "154916046X",
     "price": 27.39,
@@ -2298,10 +2298,10 @@
    }
   },
   "50623864": {
-   "checked": "2026-12-08T13:43:27.592647+00:00",
+   "checked": "2026-12-10T14:17:46.546117+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 42730,
+    "rating_count": 42740,
     "narration_rating": "4.8",
     "asin": "125077795X",
     "price": 29.24,
@@ -2314,10 +2314,10 @@
    }
   },
   "235992421": {
-   "checked": "2026-12-08T13:43:28.129721+00:00",
+   "checked": "2026-12-10T14:17:48.194688+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 707,
+    "rating_count": 711,
     "narration_rating": "4.8",
     "asin": "B0FCZXX1FG",
     "price": 23.61,
@@ -2333,10 +2333,10 @@
    }
   },
   "127305853": {
-   "checked": "2026-12-08T13:43:28.575769+00:00",
+   "checked": "2026-12-10T14:17:49.156016+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 60801,
+    "rating_count": 60821,
     "narration_rating": "4.9",
     "asin": "B0C4Q8SZRW",
     "price": 24.74,
@@ -2350,7 +2350,7 @@
    }
   },
   "902": {
-   "checked": "2026-12-08T13:43:29.105937+00:00",
+   "checked": "2026-12-10T14:17:49.743196+00:00",
    "result": {
     "rating": "4.4",
     "rating_count": 1621,
@@ -2366,7 +2366,7 @@
    }
   },
   "15818107": {
-   "checked": "2026-12-08T13:43:30.032845+00:00",
+   "checked": "2026-12-10T14:17:50.531948+00:00",
    "result": {
     "rating": "4.5",
     "rating_count": 27702,
@@ -2383,7 +2383,7 @@
    }
   },
   "1972": {
-   "checked": "2026-12-08T13:43:30.623686+00:00",
+   "checked": "2026-12-10T14:17:51.698545+00:00",
    "result": {
     "rating": "4.5",
     "rating_count": 1562,
@@ -2399,7 +2399,7 @@
    }
   },
   "85431": {
-   "checked": "2026-12-08T13:43:31.500580+00:00",
+   "checked": "2026-12-10T14:17:52.836280+00:00",
    "result": {
     "rating": "4.5",
     "rating_count": 1409,
@@ -2415,10 +2415,10 @@
    }
   },
   "54304031": {
-   "checked": "2026-12-08T13:43:31.968553+00:00",
+   "checked": "2026-12-10T14:17:53.531385+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 7261,
+    "rating_count": 7269,
     "narration_rating": "4.9",
     "asin": "1797118811",
     "price": 19.49,
@@ -2431,10 +2431,10 @@
    }
   },
   "219848315": {
-   "checked": "2026-12-08T13:43:32.667794+00:00",
+   "checked": "2026-12-10T14:17:54.052897+00:00",
    "result": {
     "rating": "4.2",
-    "rating_count": 1563,
+    "rating_count": 1564,
     "narration_rating": "4.6",
     "asin": "B0DJDMKYM1",
     "price": 23.4,
@@ -2447,10 +2447,10 @@
    }
   },
   "16158546": {
-   "checked": "2026-12-08T13:43:33.169359+00:00",
+   "checked": "2026-12-10T14:17:54.551818+00:00",
    "result": {
     "rating": "4.4",
-    "rating_count": 2115,
+    "rating_count": 2116,
     "narration_rating": "4.4",
     "asin": "B00CJ1AC1K",
     "price": 20.25,
@@ -2463,10 +2463,10 @@
    }
   },
   "49244342": {
-   "checked": "2026-12-08T13:43:33.680042+00:00",
+   "checked": "2026-12-10T14:17:55.061777+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 2169,
+    "rating_count": 2170,
     "narration_rating": "4.5",
     "asin": "1980075700",
     "price": 22.67,
@@ -2479,10 +2479,10 @@
    }
   },
   "195820807": {
-   "checked": "2026-12-08T13:43:34.178413+00:00",
+   "checked": "2026-12-10T14:17:55.666596+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 13030,
+    "rating_count": 13036,
     "narration_rating": "4.8",
     "asin": "B0CFC89N3C",
     "price": 26.45,
@@ -2497,10 +2497,10 @@
    }
   },
   "56449476": {
-   "checked": "2026-12-08T13:43:34.725227+00:00",
+   "checked": "2026-12-10T14:17:56.283210+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 10551,
+    "rating_count": 10555,
     "narration_rating": "4.6",
     "asin": "1713551144",
     "price": 20.25,
@@ -2513,10 +2513,10 @@
    }
   },
   "4069": {
-   "checked": "2026-12-08T13:43:35.283812+00:00",
+   "checked": "2026-12-10T14:17:56.851767+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 2575,
+    "rating_count": 2581,
     "narration_rating": "4.7",
     "asin": "B0CYNPSBNG",
     "price": 15.81,
@@ -2529,10 +2529,10 @@
    }
   },
   "34051011": {
-   "checked": "2026-12-08T13:43:35.723910+00:00",
+   "checked": "2026-12-10T14:17:57.294214+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 2718,
+    "rating_count": 2733,
     "narration_rating": "4.8",
     "asin": "B0DJ3H33MK",
     "price": 36.84,
@@ -2546,10 +2546,10 @@
    }
   },
   "219319489": {
-   "checked": "2026-12-08T13:43:36.236703+00:00",
+   "checked": "2026-12-10T14:17:57.782250+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 5302,
+    "rating_count": 5309,
     "narration_rating": "4.7",
     "asin": "B0DHLPYS1M",
     "price": 22.49,
@@ -2562,10 +2562,10 @@
    }
   },
   "21": {
-   "checked": "2026-12-08T13:43:36.734895+00:00",
+   "checked": "2026-12-10T14:17:58.432325+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 28748,
+    "rating_count": 28753,
     "narration_rating": "4.7",
     "asin": "B002V0KFPW",
     "price": 25.99,
@@ -2578,10 +2578,10 @@
    }
   },
   "39999": {
-   "checked": "2026-12-08T13:43:37.234470+00:00",
+   "checked": "2026-12-10T14:17:58.781736+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 3479,
+    "rating_count": 3481,
     "narration_rating": "4.7",
     "asin": "B002V0K4TE",
     "price": 11.25,
@@ -2594,10 +2594,10 @@
    }
   },
   "34066798": {
-   "checked": "2026-12-08T13:43:37.708804+00:00",
+   "checked": "2026-12-10T14:17:59.276440+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 47439,
+    "rating_count": 47443,
     "narration_rating": "4.8",
     "asin": "B01E08EG84",
     "price": 22.5,
@@ -2610,10 +2610,10 @@
    }
   },
   "4667024": {
-   "checked": "2026-12-08T13:43:38.263540+00:00",
+   "checked": "2026-12-10T14:17:59.786012+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 47660,
+    "rating_count": 47678,
     "narration_rating": "4.9",
     "asin": "B002UZKYDQ",
     "price": 24.75,
@@ -2629,10 +2629,10 @@
    }
   },
   "18143977": {
-   "checked": "2026-12-08T13:43:38.725408+00:00",
+   "checked": "2026-12-10T14:18:01.132843+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 66578,
+    "rating_count": 66586,
     "narration_rating": "4.6",
     "asin": "B00IZGD864",
     "price": 22.49,
@@ -2645,10 +2645,10 @@
    }
   },
   "19063": {
-   "checked": "2026-12-08T13:43:39.241827+00:00",
+   "checked": "2026-12-10T14:18:01.657065+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 35404,
+    "rating_count": 35410,
     "narration_rating": "4.8",
     "asin": "B002V00YSK",
     "price": 22.95,
@@ -2661,7 +2661,7 @@
    }
   },
   "40968318": {
-   "checked": "2026-12-08T13:43:39.819511+00:00",
+   "checked": "2026-12-10T14:18:02.261757+00:00",
    "result": {
     "rating": "4.6",
     "rating_count": 4375,
@@ -2677,7 +2677,7 @@
    }
   },
   "54760203": {
-   "checked": "2026-12-08T13:43:40.596377+00:00",
+   "checked": "2026-12-10T14:18:03.109139+00:00",
    "result": {
     "rating": "4.6",
     "rating_count": 755,
@@ -2693,7 +2693,7 @@
    }
   },
   "41104077": {
-   "checked": "2026-12-08T13:43:41.092619+00:00",
+   "checked": "2026-12-10T14:18:03.591804+00:00",
    "result": {
     "rating": "5.0",
     "rating_count": 1,
@@ -2709,10 +2709,10 @@
    }
   },
   "220292680": {
-   "checked": "2026-12-08T13:43:41.824078+00:00",
+   "checked": "2026-12-10T14:18:04.294751+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 755,
+    "rating_count": 756,
     "narration_rating": "4.6",
     "asin": "B0DRLL8GZT",
     "price": 21.51,
@@ -2725,10 +2725,10 @@
    }
   },
   "9684523": {
-   "checked": "2026-12-08T13:43:42.324841+00:00",
+   "checked": "2026-12-10T14:18:04.827899+00:00",
    "result": {
     "rating": "4.2",
-    "rating_count": 1271,
+    "rating_count": 1273,
     "narration_rating": "4.2",
     "asin": "B004ZLBE2S",
     "price": 20.25,
@@ -2741,10 +2741,10 @@
    }
   },
   "35995489": {
-   "checked": "2026-12-08T13:43:43.013390+00:00",
+   "checked": "2026-12-10T14:18:05.472700+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 24474,
+    "rating_count": 24488,
     "narration_rating": "4.7",
     "asin": "B07BNW151C",
     "price": 20.4,
@@ -2757,10 +2757,10 @@
    }
   },
   "58490567": {
-   "checked": "2026-12-08T13:43:43.506178+00:00",
+   "checked": "2026-12-10T14:18:05.973938+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 12818,
+    "rating_count": 12822,
     "narration_rating": "4.9",
     "asin": "B09F4PQKQC",
     "price": 29.69,
@@ -2773,10 +2773,10 @@
    }
   },
   "40899464": {
-   "checked": "2026-12-08T13:43:43.981330+00:00",
+   "checked": "2026-12-10T14:18:06.451482+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 36394,
+    "rating_count": 36397,
     "narration_rating": "4.8",
     "asin": "B07MBBHPQ5",
     "price": 29.69,
@@ -2790,7 +2790,7 @@
    }
   },
   "56970272": {
-   "checked": "2026-12-08T13:43:44.644797+00:00",
+   "checked": "2026-12-10T14:18:06.975064+00:00",
    "result": {
     "rating": "4.8",
     "rating_count": 1753,
@@ -2807,10 +2807,10 @@
    }
   },
   "50089336": {
-   "checked": "2026-12-08T13:43:45.152075+00:00",
+   "checked": "2026-12-10T14:18:07.486833+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 8270,
+    "rating_count": 8269,
     "narration_rating": "4.8",
     "asin": "0593169239",
     "price": 22.5,
@@ -2824,7 +2824,7 @@
    }
   },
   "205064698": {
-   "checked": "2026-12-08T13:43:45.642283+00:00",
+   "checked": "2026-12-10T14:18:07.978042+00:00",
    "result": {
     "rating": "4.6",
     "rating_count": 151,
@@ -2843,10 +2843,10 @@
    }
   },
   "32051912": {
-   "checked": "2026-12-08T13:43:46.142529+00:00",
+   "checked": "2026-12-10T14:18:08.480393+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 52387,
+    "rating_count": 52399,
     "narration_rating": "4.8",
     "asin": "B06Y4FV56S",
     "price": 29.69,
@@ -2859,10 +2859,10 @@
    }
   },
   "7824322": {
-   "checked": "2026-12-08T13:43:46.637819+00:00",
+   "checked": "2026-12-10T14:18:08.976583+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 2315,
+    "rating_count": 2317,
     "narration_rating": "4.4",
     "asin": "B004SICBZM",
     "price": 20.7,
@@ -2875,7 +2875,7 @@
    }
   },
   "17262236": {
-   "checked": "2026-12-08T13:43:47.199346+00:00",
+   "checked": "2026-12-10T14:18:09.609694+00:00",
    "result": {
     "rating": "4.4",
     "rating_count": 1626,
@@ -2891,10 +2891,10 @@
    }
   },
   "43868109": {
-   "checked": "2026-12-08T13:43:47.717843+00:00",
+   "checked": "2026-12-10T14:18:10.113952+00:00",
    "result": {
     "rating": "4.9",
-    "rating_count": 9705,
+    "rating_count": 9710,
     "narration_rating": "4.9",
     "asin": "0593162390",
     "price": 24.75,
@@ -2907,10 +2907,10 @@
    }
   },
   "52762903": {
-   "checked": "2026-12-08T13:43:48.209349+00:00",
+   "checked": "2026-12-10T14:18:10.606331+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 9151,
+    "rating_count": 9159,
     "narration_rating": "4.6",
     "asin": "1797105582",
     "price": 19.49,
@@ -2923,10 +2923,10 @@
    }
   },
   "50214741": {
-   "checked": "2026-12-08T13:43:48.700090+00:00",
+   "checked": "2026-12-10T14:18:11.109938+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 6233,
+    "rating_count": 6235,
     "narration_rating": "4.9",
     "asin": "0593168720",
     "price": 20.25,
@@ -2939,10 +2939,10 @@
    }
   },
   "173754979": {
-   "checked": "2026-12-08T13:43:49.238556+00:00",
+   "checked": "2026-12-10T14:18:11.641927+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 20359,
+    "rating_count": 20367,
     "narration_rating": "4.9",
     "asin": "B0CBCY41WF",
     "price": 20.25,
@@ -2955,10 +2955,10 @@
    }
   },
   "53914938": {
-   "checked": "2026-12-08T13:43:49.693590+00:00",
+   "checked": "2026-12-10T14:18:12.132866+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 26126,
+    "rating_count": 26133,
     "narration_rating": "4.9",
     "asin": "0062943499",
     "price": 29.69,
@@ -2971,13 +2971,13 @@
    }
   },
   "51152447": {
-   "checked": "2026-12-08T13:43:50.201005+00:00",
+   "checked": "2026-12-10T14:18:12.651576+00:00",
    "result": {
     "rating": "4.8",
-    "rating_count": 21397,
+    "rating_count": 21399,
     "narration_rating": "4.9",
     "asin": "0593339800",
-    "price": 22.5,
+    "price": null,
     "currency": "USD",
     "url": "https://www.audible.com/pd/0593339800",
     "narrators": [
@@ -2987,10 +2987,10 @@
    }
   },
   "60435878": {
-   "checked": "2026-12-08T13:43:50.719988+00:00",
+   "checked": "2026-12-10T14:18:13.120014+00:00",
    "result": {
     "rating": "4.4",
-    "rating_count": 8633,
+    "rating_count": 8634,
     "narration_rating": "4.7",
     "asin": "B09SS8STH8",
     "price": 20.25,
@@ -3014,10 +3014,10 @@
    }
   },
   "50202953": {
-   "checked": "2026-12-08T13:43:51.204876+00:00",
+   "checked": "2026-12-10T14:18:13.640256+00:00",
    "result": {
     "rating": "4.4",
-    "rating_count": 667,
+    "rating_count": 678,
     "narration_rating": "4.7",
     "asin": "B0H75VCVGG",
     "price": 17.0,
@@ -3030,10 +3030,10 @@
    }
   },
   "217245618": {
-   "checked": "2026-12-08T13:43:51.674662+00:00",
+   "checked": "2026-12-10T14:18:14.101786+00:00",
    "result": {
     "rating": "4.3",
-    "rating_count": 2124,
+    "rating_count": 2127,
     "narration_rating": "4.6",
     "asin": "B0DG3STL1G",
     "price": 19.8,
@@ -3046,10 +3046,10 @@
    }
   },
   "71872930": {
-   "checked": "2026-12-08T13:43:52.253774+00:00",
+   "checked": "2026-12-10T14:18:14.611495+00:00",
    "result": {
-    "rating": "4.5",
-    "rating_count": 3711,
+    "rating": "4.4",
+    "rating_count": 3714,
     "narration_rating": "4.7",
     "asin": "B0BWSLHZ59",
     "price": 21.26,
@@ -3071,10 +3071,10 @@
    }
   },
   "181110045": {
-   "checked": "2026-12-08T13:43:52.691739+00:00",
+   "checked": "2026-12-10T14:18:15.129184+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 8057,
+    "rating_count": 8069,
     "narration_rating": "4.8",
     "asin": "B0CKZH2Y5F",
     "price": 29.69,
@@ -3087,10 +3087,10 @@
    }
   },
   "215153740": {
-   "checked": "2026-12-08T13:43:53.191831+00:00",
+   "checked": "2026-12-10T14:18:15.614808+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 17991,
+    "rating_count": 18001,
     "narration_rating": "4.7",
     "asin": "B0CPL88V2M",
     "price": 22.5,
@@ -3103,10 +3103,10 @@
    }
   },
   "199698485": {
-   "checked": "2026-12-08T13:43:53.733419+00:00",
+   "checked": "2026-12-10T14:18:16.122786+00:00",
    "result": {
     "rating": "4.3",
-    "rating_count": 17035,
+    "rating_count": 17041,
     "narration_rating": "4.6",
     "asin": "B0CLGLVBMH",
     "price": 24.57,
@@ -3119,10 +3119,10 @@
    }
   },
   "252577": {
-   "checked": "2026-12-08T13:43:54.231192+00:00",
+   "checked": "2026-12-10T14:18:16.643442+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 10133,
+    "rating_count": 10135,
     "narration_rating": "4.8",
     "asin": "B002UZZ14S",
     "price": 22.49,
@@ -3135,10 +3135,10 @@
    }
   },
   "62334530": {
-   "checked": "2026-12-08T13:43:54.695065+00:00",
+   "checked": "2026-12-10T14:18:17.101066+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 17211,
+    "rating_count": 17230,
     "narration_rating": "4.8",
     "asin": "B0BHFB2WQK",
     "price": 19.49,
@@ -3160,10 +3160,10 @@
    }
   },
   "180357146": {
-   "checked": "2026-12-08T13:43:55.205275+00:00",
+   "checked": "2026-12-10T14:18:17.637170+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 11933,
+    "rating_count": 11935,
     "narration_rating": "4.7",
     "asin": "B0BVDVR6XT",
     "price": 30.02,
@@ -3176,10 +3176,10 @@
    }
   },
   "52578297": {
-   "checked": "2026-12-08T13:43:55.701388+00:00",
+   "checked": "2026-12-10T14:18:18.147686+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 71997,
+    "rating_count": 72023,
     "narration_rating": "4.8",
     "asin": "059334023X",
     "price": 18.0,
@@ -3192,10 +3192,10 @@
    }
   },
   "23692271": {
-   "checked": "2026-12-08T13:43:57.197110+00:00",
+   "checked": "2026-12-10T14:18:18.694347+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 57689,
+    "rating_count": 57691,
     "narration_rating": "4.8",
     "asin": "B0741G911Q",
     "price": 29.69,
@@ -3208,7 +3208,7 @@
    }
   },
   "11925514": {
-   "checked": "2026-12-08T13:43:57.779094+00:00",
+   "checked": "2026-12-10T14:18:19.408125+00:00",
    "result": {
     "rating": "4.3",
     "rating_count": 10663,
@@ -3225,7 +3225,7 @@
    }
   },
   "4137": {
-   "checked": "2026-12-08T13:43:58.241270+00:00",
+   "checked": "2026-12-10T14:18:19.811755+00:00",
    "result": {
     "rating": "4.5",
     "rating_count": 12542,
@@ -3241,7 +3241,7 @@
    }
   },
   "15796700": {
-   "checked": "2026-12-08T13:43:58.820783+00:00",
+   "checked": "2026-12-10T14:18:20.358213+00:00",
    "result": {
     "rating": "4.7",
     "rating_count": 332,
@@ -3257,7 +3257,7 @@
    }
   },
   "61272707": {
-   "checked": "2026-12-08T13:43:59.382189+00:00",
+   "checked": "2026-12-10T14:18:20.994828+00:00",
    "result": {
     "rating": "4.8",
     "rating_count": 65,
@@ -3273,10 +3273,10 @@
    }
   },
   "56238004": {
-   "checked": "2026-12-08T13:44:00.346939+00:00",
+   "checked": "2026-12-10T14:18:21.926126+00:00",
    "result": {
     "rating": "4.4",
-    "rating_count": 6545,
+    "rating_count": 6546,
     "narration_rating": "4.5",
     "asin": "1713584603",
     "price": 18.76,
@@ -3289,10 +3289,10 @@
    }
   },
   "61771675": {
-   "checked": "2026-12-08T13:44:00.845442+00:00",
+   "checked": "2026-12-10T14:18:22.430295+00:00",
    "result": {
     "rating": "4.3",
-    "rating_count": 8073,
+    "rating_count": 8074,
     "narration_rating": "4.4",
     "asin": "B0B7VKMC1Y",
     "price": 20.25,
@@ -3305,10 +3305,10 @@
    }
   },
   "22822858": {
-   "checked": "2026-12-08T13:44:01.354627+00:00",
+   "checked": "2026-12-10T14:18:23.400841+00:00",
    "result": {
     "rating": "4.5",
-    "rating_count": 2170,
+    "rating_count": 2177,
     "narration_rating": "4.8",
     "asin": "B0DQQX8NVH",
     "price": 33.07,
@@ -3321,7 +3321,7 @@
    }
   },
   "61049": {
-   "checked": "2026-12-08T13:44:01.835026+00:00",
+   "checked": "2026-12-10T14:18:24.016574+00:00",
    "result": {
     "rating": "4.1",
     "rating_count": 140,
@@ -3337,10 +3337,10 @@
    }
   },
   "18693910": {
-   "checked": "2026-12-08T13:44:02.421794+00:00",
+   "checked": "2026-12-10T14:18:24.685149+00:00",
    "result": {
     "rating": "4.6",
-    "rating_count": 4712,
+    "rating_count": 4713,
     "narration_rating": "4.5",
     "asin": "B00YMMTOI6",
     "price": 23.83,
@@ -3353,7 +3353,7 @@
    }
   },
   "15798109": {
-   "checked": "2026-12-08T13:44:02.942131+00:00",
+   "checked": "2026-12-10T14:18:25.707825+00:00",
    "result": {
     "rating": "4.4",
     "rating_count": 452,
@@ -3369,10 +3369,10 @@
    }
   },
   "33253215": {
-   "checked": "2026-12-08T13:44:03.424467+00:00",
+   "checked": "2026-12-10T14:18:26.207066+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 7926,
+    "rating_count": 7928,
     "narration_rating": "4.8",
     "asin": "B073XSZJKR",
     "price": 24.75,
@@ -3385,10 +3385,10 @@
    }
   },
   "27189194": {
-   "checked": "2026-12-08T13:44:03.959191+00:00",
+   "checked": "2026-12-10T14:18:26.686941+00:00",
    "result": {
     "rating": "4.4",
-    "rating_count": 1145,
+    "rating_count": 1148,
     "narration_rating": "4.6",
     "asin": "B0C7WK74GP",
     "price": 18.74,
@@ -3402,7 +3402,7 @@
    }
   },
   "52149789": {
-   "checked": "2026-12-08T13:44:04.758627+00:00",
+   "checked": "2026-12-10T14:18:27.658749+00:00",
    "result": {
     "rating": "4.2",
     "rating_count": 4451,
@@ -3420,13 +3420,13 @@
    }
   },
   "45299992": {
-   "checked": "2026-12-08T13:44:05.498075+00:00",
+   "checked": "2026-12-10T14:18:28.448463+00:00",
    "result": {
     "rating": "4.4",
-    "rating_count": 28570,
+    "rating_count": 28573,
     "narration_rating": "4.6",
     "asin": "1799708225",
-    "price": null,
+    "price": 20.06,
     "currency": "USD",
     "url": "https://www.audible.com/pd/1799708225",
     "narrators": [
@@ -3436,10 +3436,10 @@
    }
   },
   "54785515": {
-   "checked": "2026-12-08T13:42:48.675105+00:00",
+   "checked": "2026-12-10T14:17:01.861510+00:00",
    "result": {
     "rating": "4.7",
-    "rating_count": 6589,
+    "rating_count": 6590,
     "narration_rating": "4.8",
     "asin": "1250834384",
     "price": 18.1,
