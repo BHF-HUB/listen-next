@@ -1,14 +1,14 @@
 {
  "hoopla": {
   "35900387": {
-   "checked": "2026-12-06T01:40:20.540315+00:00",
+   "checked": "2026-12-11T02:06:52.361227+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Eleanor%20Oliphant%20Is%20Completely%20Fine%20honeyman&scope=everything&type=direct"
    }
   },
   "240019977": {
-   "checked": "2026-12-06T01:40:21.108795+00:00",
+   "checked": "2026-12-11T02:06:52.910977+00:00",
    "result": {
     "status": "available",
     "title_id": "18435857",
@@ -16,14 +16,14 @@
    }
   },
   "250343103": {
-   "checked": "2026-12-06T01:40:22.327972+00:00",
+   "checked": "2026-12-11T02:06:54.144529+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Solace%20in%20Winter%20lawson&scope=everything&type=direct"
    }
   },
   "243647823": {
-   "checked": "2026-12-06T01:40:22.894086+00:00",
+   "checked": "2026-12-11T02:06:54.798023+00:00",
    "result": {
     "status": "available",
     "title_id": "12291312",
@@ -31,14 +31,14 @@
    }
   },
   "58438537": {
-   "checked": "2026-12-06T01:40:24.117326+00:00",
+   "checked": "2026-12-11T02:06:55.938813+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Yellow%20Wife%20johnson&scope=everything&type=direct"
    }
   },
   "59903149": {
-   "checked": "2026-12-06T01:40:25.359859+00:00",
+   "checked": "2026-12-11T02:06:57.187778+00:00",
    "result": {
     "status": "available",
     "title_id": "15749135",
@@ -46,28 +46,28 @@
    }
   },
   "222476127": {
-   "checked": "2026-12-06T01:40:26.482054+00:00",
+   "checked": "2026-12-11T02:06:58.346960+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Where%20the%20Wildflowers%20Grow%20harris&scope=everything&type=direct"
    }
   },
   "248116509": {
-   "checked": "2026-12-06T01:40:27.691898+00:00",
+   "checked": "2026-12-11T02:06:59.516859+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Partita%20kingsolver&scope=everything&type=direct"
    }
   },
   "244969690": {
-   "checked": "2026-12-06T01:40:29.091637+00:00",
+   "checked": "2026-12-11T02:07:00.729545+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Switzy%20cline&scope=everything&type=direct"
    }
   },
   "242082631": {
-   "checked": "2026-12-06T01:40:30.378998+00:00",
+   "checked": "2026-12-11T02:07:01.911938+00:00",
    "result": {
     "status": "available",
     "title_id": "17252488",
@@ -75,35 +75,35 @@
    }
   },
   "242975253": {
-   "checked": "2026-12-06T01:40:31.484024+00:00",
+   "checked": "2026-12-11T02:07:03.157532+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Etna%20yoon&scope=everything&type=direct"
    }
   },
   "242977911": {
-   "checked": "2026-12-06T01:40:32.703388+00:00",
+   "checked": "2026-12-11T02:07:04.322286+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Burning%20Side%20damoff&scope=everything&type=direct"
    }
   },
   "246462348": {
-   "checked": "2026-12-06T01:40:33.877243+00:00",
+   "checked": "2026-12-11T02:07:05.529579+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Love%2C%20Like%20Apples%20zentner&scope=everything&type=direct"
    }
   },
   "246254464": {
-   "checked": "2026-12-06T01:40:35.511304+00:00",
+   "checked": "2026-12-11T02:07:07.054180+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Friends%20and%20Family%20baszile&scope=everything&type=direct"
    }
   },
   "179272908": {
-   "checked": "2026-12-06T01:40:36.190996+00:00",
+   "checked": "2026-12-11T02:07:07.735137+00:00",
    "result": {
     "status": "available",
     "title_id": "16628106",
@@ -111,7 +111,7 @@
    }
   },
   "245670591": {
-   "checked": "2026-12-06T01:40:36.744237+00:00",
+   "checked": "2026-12-11T02:07:08.264965+00:00",
    "result": {
     "status": "available",
     "title_id": "18009970",
@@ -119,7 +119,7 @@
    }
   },
   "76401": {
-   "checked": "2026-12-06T01:40:37.409511+00:00",
+   "checked": "2026-12-11T02:07:08.922287+00:00",
    "result": {
     "status": "available",
     "title_id": "13486011",
@@ -127,7 +127,7 @@
    }
   },
   "222794853": {
-   "checked": "2026-12-06T01:40:38.110384+00:00",
+   "checked": "2026-12-11T02:07:09.594924+00:00",
    "result": {
     "status": "available",
     "title_id": "11993848",
@@ -135,42 +135,42 @@
    }
   },
   "242376245": {
-   "checked": "2026-12-06T01:40:39.279490+00:00",
+   "checked": "2026-12-11T02:07:10.788173+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Theo%20of%20Golden%20levi&scope=everything&type=direct"
    }
   },
   "243319819": {
-   "checked": "2026-12-06T01:40:40.494460+00:00",
+   "checked": "2026-12-11T02:07:12.097548+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=All%20That%27s%20Unseen%20hackney&scope=everything&type=direct"
    }
   },
   "182733784": {
-   "checked": "2026-12-06T01:40:41.677256+00:00",
+   "checked": "2026-12-11T02:07:13.163561+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Nuclear%20War%20jacobsen&scope=everything&type=direct"
    }
   },
   "54063343": {
-   "checked": "2026-12-06T01:40:42.900370+00:00",
+   "checked": "2026-12-11T02:07:14.372397+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Hour%20of%20the%20Witch%20bohjalian&scope=everything&type=direct"
    }
   },
   "58464584": {
-   "checked": "2026-12-06T01:40:44.211405+00:00",
+   "checked": "2026-12-11T02:07:15.616984+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=You%20Better%20Be%20Lightning%20gibson&scope=everything&type=direct"
    }
   },
   "243596291": {
-   "checked": "2026-12-06T01:40:44.847942+00:00",
+   "checked": "2026-12-11T02:07:16.213657+00:00",
    "result": {
     "status": "available",
     "title_id": "20043525",
@@ -178,7 +178,7 @@
    }
   },
   "244942030": {
-   "checked": "2026-12-06T01:40:45.432752+00:00",
+   "checked": "2026-12-11T02:07:16.832384+00:00",
    "result": {
     "status": "available",
     "title_id": "18067122",
@@ -186,7 +186,7 @@
    }
   },
   "223641004": {
-   "checked": "2026-12-06T01:40:45.977384+00:00",
+   "checked": "2026-12-11T02:07:17.430339+00:00",
    "result": {
     "status": "available",
     "title_id": "10756517",
@@ -194,14 +194,14 @@
    }
   },
   "214151487": {
-   "checked": "2026-12-06T01:40:47.202771+00:00",
+   "checked": "2026-12-11T02:07:18.630078+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Women%20on%20Platform%20Two%20anthony&scope=everything&type=direct"
    }
   },
   "251180410": {
-   "checked": "2026-12-06T01:40:47.858086+00:00",
+   "checked": "2026-12-11T02:07:19.242187+00:00",
    "result": {
     "status": "available",
     "title_id": "15203576",
@@ -209,14 +209,14 @@
    }
   },
   "214151359": {
-   "checked": "2026-12-06T01:40:48.995095+00:00",
+   "checked": "2026-12-11T02:07:20.373085+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Story%20She%20Left%20Behind%20henry&scope=everything&type=direct"
    }
   },
   "244962264": {
-   "checked": "2026-12-06T01:40:49.574539+00:00",
+   "checked": "2026-12-11T02:07:20.984783+00:00",
    "result": {
     "status": "available",
     "title_id": "16139679",
@@ -224,7 +224,7 @@
    }
   },
   "63880836": {
-   "checked": "2026-12-06T01:40:50.190370+00:00",
+   "checked": "2026-12-11T02:07:21.665596+00:00",
    "result": {
     "status": "available",
     "title_id": "15910083",
@@ -232,21 +232,21 @@
    }
   },
   "240019805": {
-   "checked": "2026-12-06T01:40:51.391856+00:00",
+   "checked": "2026-12-11T02:07:22.784073+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Meet%20Me%20in%20the%20Garden%20lacour&scope=everything&type=direct"
    }
   },
   "244206039": {
-   "checked": "2026-12-06T01:40:52.585248+00:00",
+   "checked": "2026-12-11T02:07:24.015298+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Sunlight%20Finds%20You%20moriarty&scope=everything&type=direct"
    }
   },
   "56783258": {
-   "checked": "2026-12-06T01:40:53.185781+00:00",
+   "checked": "2026-12-11T02:07:24.697446+00:00",
    "result": {
     "status": "available",
     "title_id": "15694391",
@@ -254,15 +254,15 @@
    }
   },
   "242693052": {
-   "checked": "2026-12-06T01:40:53.786383+00:00",
+   "checked": "2026-12-11T02:07:25.238688+00:00",
    "result": {
     "status": "available",
-    "title_id": "18763611",
-    "url": "https://www.hoopladigital.com/title/18763611"
+    "title_id": "15023172",
+    "url": "https://www.hoopladigital.com/title/15023172"
    }
   },
   "187117": {
-   "checked": "2026-12-06T01:40:54.425234+00:00",
+   "checked": "2026-12-11T02:07:25.848745+00:00",
    "result": {
     "status": "available",
     "title_id": "16324620",
@@ -270,14 +270,14 @@
    }
   },
   "61964751": {
-   "checked": "2026-12-06T01:40:55.590201+00:00",
+   "checked": "2026-12-11T02:07:27.002700+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Secret%20Book%20of%20Flora%20Lea%20henry&scope=everything&type=direct"
    }
   },
   "58891551": {
-   "checked": "2026-12-06T01:40:56.195508+00:00",
+   "checked": "2026-12-11T02:07:27.610713+00:00",
    "result": {
     "status": "available",
     "title_id": "14634454",
@@ -285,7 +285,7 @@
    }
   },
   "242765313": {
-   "checked": "2026-12-06T01:40:56.842013+00:00",
+   "checked": "2026-12-11T02:07:28.223389+00:00",
    "result": {
     "status": "available",
     "title_id": "14092385",
@@ -293,7 +293,7 @@
    }
   },
   "21853621": {
-   "checked": "2026-12-06T01:40:57.364022+00:00",
+   "checked": "2026-12-11T02:07:28.823082+00:00",
    "result": {
     "status": "available",
     "title_id": "12028166",
@@ -301,7 +301,7 @@
    }
   },
   "235992376": {
-   "checked": "2026-12-06T01:40:58.022099+00:00",
+   "checked": "2026-12-11T02:07:29.424025+00:00",
    "result": {
     "status": "available",
     "title_id": "17753332",
@@ -309,28 +309,28 @@
    }
   },
   "219301727": {
-   "checked": "2026-12-06T01:40:59.309692+00:00",
+   "checked": "2026-12-11T02:07:30.687997+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=These%20Heathens%20mckenzie&scope=everything&type=direct"
    }
   },
   "216625366": {
-   "checked": "2026-12-06T01:41:00.631245+00:00",
+   "checked": "2026-12-11T02:07:31.960777+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Sideways%20Life%20of%20Denny%20Voss%20kennedy&scope=everything&type=direct"
    }
   },
   "232794526": {
-   "checked": "2026-12-06T01:41:01.731761+00:00",
+   "checked": "2026-12-11T02:07:33.097481+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=This%20Book%20Made%20Me%20Think%20of%20You%20page&scope=everything&type=direct"
    }
   },
   "246933602": {
-   "checked": "2026-12-06T01:41:03.237411+00:00",
+   "checked": "2026-12-11T02:07:34.321317+00:00",
    "result": {
     "status": "available",
     "title_id": "12207046",
@@ -338,7 +338,7 @@
    }
   },
   "199798217": {
-   "checked": "2026-12-06T01:41:03.834939+00:00",
+   "checked": "2026-12-11T02:07:34.952192+00:00",
    "result": {
     "status": "available",
     "title_id": "16348964",
@@ -346,7 +346,7 @@
    }
   },
   "228820257": {
-   "checked": "2026-12-06T01:41:04.495293+00:00",
+   "checked": "2026-12-11T02:07:35.593460+00:00",
    "result": {
     "status": "available",
     "title_id": "19769978",
@@ -354,28 +354,28 @@
    }
   },
   "240019823": {
-   "checked": "2026-12-06T01:41:05.631420+00:00",
+   "checked": "2026-12-11T02:07:36.725015+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Good%20Joy%2C%20Bad%20Joy%20brammer&scope=everything&type=direct"
    }
   },
   "218695909": {
-   "checked": "2026-12-06T01:41:06.828900+00:00",
+   "checked": "2026-12-11T02:07:37.937733+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=What%20Kind%20of%20Paradise%20brown&scope=everything&type=direct"
    }
   },
   "241126110": {
-   "checked": "2026-12-06T01:41:08.074297+00:00",
+   "checked": "2026-12-11T02:07:39.150404+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Chateau%20on%20Sunset%20lester&scope=everything&type=direct"
    }
   },
   "240077087": {
-   "checked": "2026-12-06T01:41:08.681394+00:00",
+   "checked": "2026-12-11T02:07:39.786191+00:00",
    "result": {
     "status": "available",
     "title_id": "18649058",
@@ -383,14 +383,14 @@
    }
   },
   "59900688": {
-   "checked": "2026-12-06T01:41:09.879112+00:00",
+   "checked": "2026-12-11T02:07:40.939359+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Solito%20zamora&scope=everything&type=direct"
    }
   },
   "58803339": {
-   "checked": "2026-12-06T01:41:11.063552+00:00",
+   "checked": "2026-12-11T02:07:42.105432+00:00",
    "result": {
     "status": "available",
     "title_id": "19284376",
@@ -398,7 +398,7 @@
    }
   },
   "8664353": {
-   "checked": "2026-12-06T01:41:11.655475+00:00",
+   "checked": "2026-12-11T02:07:42.763468+00:00",
    "result": {
     "status": "available",
     "title_id": "18390258",
@@ -406,14 +406,14 @@
    }
   },
   "235992395": {
-   "checked": "2026-12-06T01:41:12.923219+00:00",
+   "checked": "2026-12-11T02:07:43.985957+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Cleo%20Dang%20Would%20Rather%20Be%20Dead%20nguyen&scope=everything&type=direct"
    }
   },
   "55004514": {
-   "checked": "2026-12-06T01:41:13.508104+00:00",
+   "checked": "2026-12-11T02:07:44.595094+00:00",
    "result": {
     "status": "available",
     "title_id": "13824393",
@@ -421,7 +421,7 @@
    }
   },
   "166997": {
-   "checked": "2026-12-06T01:41:14.203304+00:00",
+   "checked": "2026-12-11T02:07:45.276333+00:00",
    "result": {
     "status": "available",
     "title_id": "13485096",
@@ -429,21 +429,21 @@
    }
   },
   "57429914": {
-   "checked": "2026-12-06T01:41:15.643431+00:00",
+   "checked": "2026-12-11T02:07:46.659903+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Keeper%20of%20Happy%20Endings%20davis&scope=everything&type=direct"
    }
   },
   "201794912": {
-   "checked": "2026-12-06T01:41:16.942467+00:00",
+   "checked": "2026-12-11T02:07:47.892043+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Last%20Secret%20of%20Lily%20Adams%20blaydes&scope=everything&type=direct"
    }
   },
   "232209360": {
-   "checked": "2026-12-06T01:41:17.832786+00:00",
+   "checked": "2026-12-11T02:07:48.493046+00:00",
    "result": {
     "status": "available",
     "title_id": "18781833",
@@ -451,14 +451,14 @@
    }
   },
   "237693020": {
-   "checked": "2026-12-06T01:41:18.986002+00:00",
+   "checked": "2026-12-11T02:07:49.713457+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Upward%20Bound%20brown&scope=everything&type=direct"
    }
   },
   "33413128": {
-   "checked": "2026-12-06T01:41:19.614526+00:00",
+   "checked": "2026-12-11T02:07:50.271405+00:00",
    "result": {
     "status": "available",
     "title_id": "15156258",
@@ -466,14 +466,14 @@
    }
   },
   "49127718": {
-   "checked": "2026-12-06T01:41:20.824233+00:00",
+   "checked": "2026-12-11T02:07:51.498538+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Anxious%20People%20backman&scope=everything&type=direct"
    }
   },
   "235260861": {
-   "checked": "2026-12-06T01:41:22.021034+00:00",
+   "checked": "2026-12-11T02:07:52.720693+00:00",
    "result": {
     "status": "available",
     "title_id": "19652044",
@@ -481,7 +481,7 @@
    }
   },
   "222376836": {
-   "checked": "2026-12-06T01:41:22.629342+00:00",
+   "checked": "2026-12-11T02:07:53.564214+00:00",
    "result": {
     "status": "available",
     "title_id": "18067122",
@@ -489,21 +489,21 @@
    }
   },
   "235699977": {
-   "checked": "2026-12-06T01:41:24.026650+00:00",
+   "checked": "2026-12-11T02:07:54.872833+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Where%20the%20Girls%20Were%20schatz&scope=everything&type=direct"
    }
   },
   "25893693": {
-   "checked": "2026-12-06T01:41:25.203233+00:00",
+   "checked": "2026-12-11T02:07:56.187154+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Lilac%20Girls%20kelly&scope=everything&type=direct"
    }
   },
   "40097951": {
-   "checked": "2026-12-06T01:41:25.779668+00:00",
+   "checked": "2026-12-11T02:07:56.784095+00:00",
    "result": {
     "status": "available",
     "title_id": "12637626",
@@ -511,7 +511,7 @@
    }
   },
   "18774964": {
-   "checked": "2026-12-06T01:41:26.358240+00:00",
+   "checked": "2026-12-11T02:07:57.399511+00:00",
    "result": {
     "status": "available",
     "title_id": "15177318",
@@ -519,29 +519,28 @@
    }
   },
   "241126800": {
-   "checked": "2026-12-06T01:41:27.622951+00:00",
+   "checked": "2026-12-11T02:07:58.603948+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Kin%20jones&scope=everything&type=direct"
    }
   },
   "233717140": {
-   "checked": "2026-12-06T01:41:28.142677+00:00",
+   "checked": "2026-12-11T02:07:59.792218+00:00",
    "result": {
-    "status": "available",
-    "title_id": "13535792",
-    "url": "https://www.hoopladigital.com/title/13535792"
+    "status": "not_found",
+    "search_url": "https://www.hoopladigital.com/search?q=Good%20People%20sabit&scope=everything&type=direct"
    }
   },
   "22929586": {
-   "checked": "2026-12-06T01:41:29.367507+00:00",
+   "checked": "2026-12-11T02:08:01.047303+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=A%20Manual%20for%20Cleaning%20Women%20berlin&scope=everything&type=direct"
    }
   },
   "52439531": {
-   "checked": "2026-12-06T01:41:29.960056+00:00",
+   "checked": "2026-12-11T02:08:01.614230+00:00",
    "result": {
     "status": "available",
     "title_id": "17385075",
@@ -549,7 +548,7 @@
    }
   },
   "50623864": {
-   "checked": "2026-12-06T01:41:30.622636+00:00",
+   "checked": "2026-12-11T02:08:02.259061+00:00",
    "result": {
     "status": "available",
     "title_id": "13027284",
@@ -557,14 +556,14 @@
    }
   },
   "235992421": {
-   "checked": "2026-12-06T01:41:31.759023+00:00",
+   "checked": "2026-12-11T02:08:03.383048+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Keeper%20of%20Lost%20Children%20johnson&scope=everything&type=direct"
    }
   },
   "127305853": {
-   "checked": "2026-12-06T01:41:32.318769+00:00",
+   "checked": "2026-12-11T02:08:03.984552+00:00",
    "result": {
     "status": "available",
     "title_id": "16139679",
@@ -572,14 +571,14 @@
    }
   },
   "902": {
-   "checked": "2026-12-06T01:41:33.542437+00:00",
+   "checked": "2026-12-11T02:08:05.176625+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Westing%20Game%20raskin&scope=everything&type=direct"
    }
   },
   "15818107": {
-   "checked": "2026-12-06T01:41:34.353494+00:00",
+   "checked": "2026-12-11T02:08:05.915030+00:00",
    "result": {
     "status": "available",
     "title_id": "13341160",
@@ -587,7 +586,7 @@
    }
   },
   "1972": {
-   "checked": "2026-12-06T01:41:35.045714+00:00",
+   "checked": "2026-12-11T02:08:06.836810+00:00",
    "result": {
     "status": "available",
     "title_id": "11373691",
@@ -595,7 +594,7 @@
    }
   },
   "85431": {
-   "checked": "2026-12-06T01:41:35.949872+00:00",
+   "checked": "2026-12-11T02:08:07.589657+00:00",
    "result": {
     "status": "available",
     "title_id": "13523374",
@@ -603,21 +602,21 @@
    }
   },
   "54304031": {
-   "checked": "2026-12-06T01:41:37.060625+00:00",
+   "checked": "2026-12-11T02:08:08.742687+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Yellow%20Wife%20johnson&scope=everything&type=direct"
    }
   },
   "219848315": {
-   "checked": "2026-12-06T01:41:38.323904+00:00",
+   "checked": "2026-12-11T02:08:09.952222+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Emperor%20of%20Gladness%20vuong&scope=everything&type=direct"
    }
   },
   "16158546": {
-   "checked": "2026-12-06T01:41:39.517650+00:00",
+   "checked": "2026-12-11T02:08:11.125291+00:00",
    "result": {
     "status": "available",
     "title_id": "14447993",
@@ -625,7 +624,7 @@
    }
   },
   "49244342": {
-   "checked": "2026-12-06T01:41:40.131414+00:00",
+   "checked": "2026-12-11T02:08:11.747319+00:00",
    "result": {
     "status": "available",
     "title_id": "13496356",
@@ -633,7 +632,7 @@
    }
   },
   "195820807": {
-   "checked": "2026-12-06T01:41:41.287993+00:00",
+   "checked": "2026-12-11T02:08:12.960993+00:00",
    "result": {
     "status": "available",
     "title_id": "16422230",
@@ -641,14 +640,14 @@
    }
   },
   "56449476": {
-   "checked": "2026-12-06T01:41:42.543663+00:00",
+   "checked": "2026-12-11T02:08:14.176632+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=West%20with%20Giraffes%20rutledge&scope=everything&type=direct"
    }
   },
   "4069": {
-   "checked": "2026-12-06T01:41:43.233811+00:00",
+   "checked": "2026-12-11T02:08:14.815418+00:00",
    "result": {
     "status": "available",
     "title_id": "16724819",
@@ -656,7 +655,7 @@
    }
   },
   "34051011": {
-   "checked": "2026-12-06T01:41:44.388223+00:00",
+   "checked": "2026-12-11T02:08:15.961709+00:00",
    "result": {
     "status": "available",
     "title_id": "15480419",
@@ -664,28 +663,28 @@
    }
   },
   "219319489": {
-   "checked": "2026-12-06T01:41:45.552289+00:00",
+   "checked": "2026-12-11T02:08:17.286708+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20River%20Is%20Waiting%20lamb&scope=everything&type=direct"
    }
   },
   "21": {
-   "checked": "2026-12-06T01:41:46.822233+00:00",
+   "checked": "2026-12-11T02:08:18.440978+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=A%20Short%20History%20of%20Nearly%20Everything%20bryson&scope=everything&type=direct"
    }
   },
   "39999": {
-   "checked": "2026-12-06T01:41:47.994524+00:00",
+   "checked": "2026-12-11T02:08:19.629863+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Boy%20in%20the%20Striped%20Pajamas%20boyne&scope=everything&type=direct"
    }
   },
   "34066798": {
-   "checked": "2026-12-06T01:41:48.589462+00:00",
+   "checked": "2026-12-11T02:08:20.243909+00:00",
    "result": {
     "status": "available",
     "title_id": "15203576",
@@ -693,21 +692,21 @@
    }
   },
   "4667024": {
-   "checked": "2026-12-06T01:41:49.717539+00:00",
+   "checked": "2026-12-11T02:08:21.380098+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Help%20stockett&scope=everything&type=direct"
    }
   },
   "18143977": {
-   "checked": "2026-12-06T01:41:50.956393+00:00",
+   "checked": "2026-12-11T02:08:22.635828+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=All%20the%20Light%20We%20Cannot%20See%20doerr&scope=everything&type=direct"
    }
   },
   "19063": {
-   "checked": "2026-12-06T01:41:52.180659+00:00",
+   "checked": "2026-12-11T02:08:23.777558+00:00",
    "result": {
     "status": "available",
     "title_id": "19755179",
@@ -715,21 +714,21 @@
    }
   },
   "40968318": {
-   "checked": "2026-12-06T01:41:53.461517+00:00",
+   "checked": "2026-12-11T02:08:25.012852+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Beantown%20Girls%20healey&scope=everything&type=direct"
    }
   },
   "54760203": {
-   "checked": "2026-12-06T01:41:54.715252+00:00",
+   "checked": "2026-12-11T02:08:26.259830+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Secret%20Stealers%20healey&scope=everything&type=direct"
    }
   },
   "41104077": {
-   "checked": "2026-12-06T01:41:55.434192+00:00",
+   "checked": "2026-12-11T02:08:26.839573+00:00",
    "result": {
     "status": "available",
     "title_id": "11932961",
@@ -737,28 +736,28 @@
    }
   },
   "220292680": {
-   "checked": "2026-12-06T01:41:56.743697+00:00",
+   "checked": "2026-12-11T02:08:28.103144+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Women%20of%20Arlington%20Hall%20healey&scope=everything&type=direct"
    }
   },
   "9684523": {
-   "checked": "2026-12-06T01:41:57.995758+00:00",
+   "checked": "2026-12-11T02:08:29.295124+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Caleb%27s%20Crossing%20brooks&scope=everything&type=direct"
    }
   },
   "35995489": {
-   "checked": "2026-12-06T01:41:59.305125+00:00",
+   "checked": "2026-12-11T02:08:30.603799+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Extraordinary%20Life%20of%20Sam%20Hell%20dugoni&scope=everything&type=direct"
    }
   },
   "58490567": {
-   "checked": "2026-12-06T01:41:59.896227+00:00",
+   "checked": "2026-12-11T02:08:31.182290+00:00",
    "result": {
     "status": "available",
     "title_id": "14508607",
@@ -766,7 +765,7 @@
    }
   },
   "40899464": {
-   "checked": "2026-12-06T01:42:00.503029+00:00",
+   "checked": "2026-12-11T02:08:31.800347+00:00",
    "result": {
     "status": "available",
     "title_id": "12291312",
@@ -774,28 +773,28 @@
    }
   },
   "56970272": {
-   "checked": "2026-12-06T01:42:01.709353+00:00",
+   "checked": "2026-12-11T02:08:32.961218+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=I%20Must%20Betray%20You%20sepetys&scope=everything&type=direct"
    }
   },
   "50089336": {
-   "checked": "2026-12-06T01:42:02.891220+00:00",
+   "checked": "2026-12-11T02:08:34.168171+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Code%20Name%20H%C3%A9l%C3%A8ne%20lawhon&scope=everything&type=direct"
    }
   },
   "205064698": {
-   "checked": "2026-12-06T01:42:04.118013+00:00",
+   "checked": "2026-12-11T02:08:35.393257+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Bletchley%20Riddle%20sepetys&scope=everything&type=direct"
    }
   },
   "32051912": {
-   "checked": "2026-12-06T01:42:04.711942+00:00",
+   "checked": "2026-12-11T02:08:36.007653+00:00",
    "result": {
     "status": "available",
     "title_id": "11876861",
@@ -803,21 +802,21 @@
    }
   },
   "7824322": {
-   "checked": "2026-12-06T01:42:06.221367+00:00",
+   "checked": "2026-12-11T02:08:37.181013+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Between%20Shades%20of%20Gray%20sepetys&scope=everything&type=direct"
    }
   },
   "17262236": {
-   "checked": "2026-12-06T01:42:07.462802+00:00",
+   "checked": "2026-12-11T02:08:38.388489+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Rose%20Under%20Fire%20wein&scope=everything&type=direct"
    }
   },
   "43868109": {
-   "checked": "2026-12-06T01:42:08.057132+00:00",
+   "checked": "2026-12-11T02:08:39.014480+00:00",
    "result": {
     "status": "available",
     "title_id": "15973857",
@@ -825,21 +824,21 @@
    }
   },
   "52762903": {
-   "checked": "2026-12-06T01:42:09.318983+00:00",
+   "checked": "2026-12-11T02:08:40.224801+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Book%20of%20Lost%20Names%20harmel&scope=everything&type=direct"
    }
   },
   "50214741": {
-   "checked": "2026-12-06T01:42:10.517387+00:00",
+   "checked": "2026-12-11T02:08:41.755906+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Girl%20with%20the%20Louding%20Voice%20dare&scope=everything&type=direct"
    }
   },
   "173754979": {
-   "checked": "2026-12-06T01:42:11.073710+00:00",
+   "checked": "2026-12-11T02:08:42.353910+00:00",
    "result": {
     "status": "available",
     "title_id": "18251088",
@@ -847,7 +846,7 @@
    }
   },
   "53914938": {
-   "checked": "2026-12-06T01:42:11.761987+00:00",
+   "checked": "2026-12-11T02:08:42.924083+00:00",
    "result": {
     "status": "available",
     "title_id": "13377129",
@@ -855,7 +854,7 @@
    }
   },
   "51152447": {
-   "checked": "2026-12-06T01:42:12.879044+00:00",
+   "checked": "2026-12-11T02:08:43.551921+00:00",
    "result": {
     "status": "available",
     "title_id": "18838062",
@@ -863,14 +862,14 @@
    }
   },
   "60435878": {
-   "checked": "2026-12-06T01:42:14.115735+00:00",
+   "checked": "2026-12-11T02:08:44.738489+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Carrie%20Soto%20Is%20Back%20reid&scope=everything&type=direct"
    }
   },
   "50202953": {
-   "checked": "2026-12-06T01:42:15.276655+00:00",
+   "checked": "2026-12-11T02:08:45.963318+00:00",
    "result": {
     "status": "available",
     "title_id": "20475344",
@@ -878,7 +877,7 @@
    }
   },
   "217245618": {
-   "checked": "2026-12-06T01:42:16.542894+00:00",
+   "checked": "2026-12-11T02:08:47.164949+00:00",
    "result": {
     "status": "available",
     "title_id": "12207046",
@@ -886,14 +885,14 @@
    }
   },
   "71872930": {
-   "checked": "2026-12-06T01:42:17.658316+00:00",
+   "checked": "2026-12-11T02:08:48.331432+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=North%20Woods%20mason&scope=everything&type=direct"
    }
   },
   "181110045": {
-   "checked": "2026-12-06T01:42:18.261508+00:00",
+   "checked": "2026-12-11T02:08:48.955757+00:00",
    "result": {
     "status": "available",
     "title_id": "16324588",
@@ -901,21 +900,21 @@
    }
   },
   "215153740": {
-   "checked": "2026-12-06T01:42:19.486953+00:00",
+   "checked": "2026-12-11T02:08:50.144844+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=All%20the%20Colors%20of%20the%20Dark%20whitaker&scope=everything&type=direct"
    }
   },
   "199698485": {
-   "checked": "2026-12-06T01:42:20.846509+00:00",
+   "checked": "2026-12-11T02:08:51.375787+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20God%20of%20the%20Woods%20moore&scope=everything&type=direct"
    }
   },
   "252577": {
-   "checked": "2026-12-06T01:42:21.311492+00:00",
+   "checked": "2026-12-11T02:08:51.972751+00:00",
    "result": {
     "status": "available",
     "title_id": "11385198",
@@ -923,14 +922,14 @@
    }
   },
   "62334530": {
-   "checked": "2026-12-06T01:42:22.448775+00:00",
+   "checked": "2026-12-11T02:08:53.129300+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=None%20of%20This%20Is%20True%20jewell&scope=everything&type=direct"
    }
   },
   "180357146": {
-   "checked": "2026-12-06T01:42:23.086873+00:00",
+   "checked": "2026-12-11T02:08:53.749726+00:00",
    "result": {
     "status": "available",
     "title_id": "15694495",
@@ -938,14 +937,14 @@
    }
   },
   "52578297": {
-   "checked": "2026-12-06T01:42:24.299701+00:00",
+   "checked": "2026-12-11T02:08:54.943064+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Midnight%20Library%20haig&scope=everything&type=direct"
    }
   },
   "23692271": {
-   "checked": "2026-12-06T01:42:24.894748+00:00",
+   "checked": "2026-12-11T02:08:55.545044+00:00",
    "result": {
     "status": "available",
     "title_id": "11895338",
@@ -953,21 +952,21 @@
    }
   },
   "11925514": {
-   "checked": "2026-12-06T01:42:26.153859+00:00",
+   "checked": "2026-12-11T02:08:56.799845+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Code%20Name%20Verity%20wein&scope=everything&type=direct"
    }
   },
   "4137": {
-   "checked": "2026-12-06T01:42:27.380935+00:00",
+   "checked": "2026-12-11T02:08:57.956950+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Me%20Talk%20Pretty%20One%20Day%20sedaris&scope=everything&type=direct"
    }
   },
   "15796700": {
-   "checked": "2026-12-06T01:42:27.979147+00:00",
+   "checked": "2026-12-11T02:08:58.641163+00:00",
    "result": {
     "status": "available",
     "title_id": "18521096",
@@ -975,14 +974,14 @@
    }
   },
   "61272707": {
-   "checked": "2026-12-06T01:42:29.239343+00:00",
+   "checked": "2026-12-11T02:08:59.918125+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=What%20Looks%20Like%20Bravery%20braitman&scope=everything&type=direct"
    }
   },
   "56238004": {
-   "checked": "2026-12-06T01:42:30.619042+00:00",
+   "checked": "2026-12-11T02:09:01.258331+00:00",
    "result": {
     "status": "available",
     "title_id": "12196133",
@@ -990,21 +989,21 @@
    }
   },
   "61771675": {
-   "checked": "2026-12-06T01:42:31.874474+00:00",
+   "checked": "2026-12-11T02:09:02.467172+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Hello%20Beautiful%20napolitano&scope=everything&type=direct"
    }
   },
   "22822858": {
-   "checked": "2026-12-06T01:42:33.065137+00:00",
+   "checked": "2026-12-11T02:09:03.672831+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=A%20Little%20Life%20yanagihara&scope=everything&type=direct"
    }
   },
   "61049": {
-   "checked": "2026-12-06T01:42:33.652034+00:00",
+   "checked": "2026-12-11T02:09:04.336526+00:00",
    "result": {
     "status": "available",
     "title_id": "11645572",
@@ -1012,7 +1011,7 @@
    }
   },
   "18693910": {
-   "checked": "2026-12-06T01:42:36.704050+00:00",
+   "checked": "2026-12-11T02:09:05.607136+00:00",
    "result": {
     "status": "available",
     "title_id": "18618143",
@@ -1020,21 +1019,21 @@
    }
   },
   "15798109": {
-   "checked": "2026-12-06T01:42:37.636760+00:00",
+   "checked": "2026-12-11T02:09:06.775545+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=Toms%20River%20fagin&scope=everything&type=direct"
    }
   },
   "33253215": {
-   "checked": "2026-12-06T01:42:38.823513+00:00",
+   "checked": "2026-12-11T02:09:07.957790+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=The%20Heart%27s%20Invisible%20Furies%20boyne&scope=everything&type=direct"
    }
   },
   "27189194": {
-   "checked": "2026-12-06T01:42:39.989868+00:00",
+   "checked": "2026-12-11T02:09:09.142253+00:00",
    "result": {
     "status": "available",
     "title_id": "14442250",
@@ -1042,7 +1041,7 @@
    }
   },
   "52149789": {
-   "checked": "2026-12-06T01:42:41.540811+00:00",
+   "checked": "2026-12-11T02:09:10.697174+00:00",
    "result": {
     "status": "available",
     "title_id": "16978008",
@@ -1050,7 +1049,7 @@
    }
   },
   "45299992": {
-   "checked": "2026-12-06T01:42:43.020345+00:00",
+   "checked": "2026-12-11T02:09:12.909621+00:00",
    "result": {
     "status": "not_found",
     "search_url": "https://www.hoopladigital.com/search?q=If%20You%20Tell%20olsen&scope=everything&type=direct"
