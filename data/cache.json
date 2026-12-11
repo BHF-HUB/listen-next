@@ -1062,6 +1062,53 @@
     "title_id": "13978365",
     "url": "https://www.hoopladigital.com/title/13978365"
    }
+  },
+  "238226991": {
+   "checked": "2026-12-11T13:17:41.128437+00:00",
+   "result": {
+    "status": "available",
+    "title_id": "15971008",
+    "url": "https://www.hoopladigital.com/title/15971008"
+   }
+  },
+  "241126782": {
+   "checked": "2026-12-11T13:17:42.364652+00:00",
+   "result": {
+    "status": "available",
+    "title_id": "20292794",
+    "url": "https://www.hoopladigital.com/title/20292794"
+   }
+  },
+  "231127044": {
+   "checked": "2026-12-11T13:17:43.541860+00:00",
+   "result": {
+    "status": "not_found",
+    "search_url": "https://www.hoopladigital.com/search?q=Mad%20Mabel%20hepworth&scope=everything&type=direct"
+   }
+  },
+  "248221505": {
+   "checked": "2026-12-11T13:17:44.779591+00:00",
+   "result": {
+    "status": "available",
+    "title_id": "18739773",
+    "url": "https://www.hoopladigital.com/title/18739773"
+   }
+  },
+  "62365896": {
+   "checked": "2026-12-11T13:17:45.411584+00:00",
+   "result": {
+    "status": "available",
+    "title_id": "15364522",
+    "url": "https://www.hoopladigital.com/title/15364522"
+   }
+  },
+  "217204419": {
+   "checked": "2026-12-11T13:17:46.094931+00:00",
+   "result": {
+    "status": "available",
+    "title_id": "18406253",
+    "url": "https://www.hoopladigital.com/title/18406253"
+   }
   }
  },
  "audible": {
@@ -3448,6 +3495,103 @@
      "Oliver Burkeman"
     ],
     "runtime_min": 373
+   }
+  },
+  "238226991": {
+   "checked": "2026-12-11T13:17:41.419533+00:00",
+   "result": {
+    "rating": "4.6",
+    "rating_count": 2536,
+    "narration_rating": "4.7",
+    "asin": "B0FKVQTQJK",
+    "price": 23.4,
+    "currency": "USD",
+    "url": "https://www.audible.com/pd/B0FKVQTQJK",
+    "narrators": [
+     "Patrick Radden Keefe"
+    ],
+    "runtime_min": 779
+   }
+  },
+  "241126782": {
+   "checked": "2026-12-11T13:17:42.535660+00:00",
+   "result": {
+    "rating": "4.6",
+    "rating_count": 2082,
+    "narration_rating": "4.8",
+    "asin": "B0FSLMWMTX",
+    "price": 26.46,
+    "currency": "USD",
+    "url": "https://www.audible.com/pd/B0FSLMWMTX",
+    "narrators": [
+     "Dane Whyte O'Hara"
+    ],
+    "runtime_min": 1007
+   }
+  },
+  "231127044": {
+   "checked": "2026-12-11T13:17:43.700683+00:00",
+   "result": {
+    "rating": "4.8",
+    "rating_count": 24122,
+    "narration_rating": "4.9",
+    "asin": "B0F9M49CKG",
+    "price": 20.24,
+    "currency": "USD",
+    "url": "https://www.audible.com/pd/B0F9M49CKG",
+    "narrators": [
+     "Hannah Fredericksen",
+     "Jenny Seedsman"
+    ],
+    "runtime_min": 560
+   }
+  },
+  "248221505": {
+   "checked": "2026-12-11T13:17:45.064383+00:00",
+   "result": {
+    "rating": "4.7",
+    "rating_count": 269,
+    "narration_rating": "4.8",
+    "asin": "B0GP786SYG",
+    "price": 20.99,
+    "currency": "USD",
+    "url": "https://www.audible.com/pd/B0GP786SYG",
+    "narrators": [
+     "Moe Dunford"
+    ],
+    "runtime_min": 688
+   }
+  },
+  "62365896": {
+   "checked": "2026-12-11T13:17:45.690905+00:00",
+   "result": {
+    "rating": "4.6",
+    "rating_count": 3370,
+    "narration_rating": "4.7",
+    "asin": "B0BGMMC9F9",
+    "price": 26.09,
+    "currency": "USD",
+    "url": "https://www.audible.com/pd/B0BGMMC9F9",
+    "narrators": [
+     "Eileen Stevens"
+    ],
+    "runtime_min": 618
+   }
+  },
+  "217204419": {
+   "checked": "2026-12-11T13:17:46.246165+00:00",
+   "result": {
+    "rating": "4.5",
+    "rating_count": 1983,
+    "narration_rating": "4.7",
+    "asin": "B0FCV7FFPV",
+    "price": 17.82,
+    "currency": "USD",
+    "url": "https://www.audible.com/pd/B0FCV7FFPV",
+    "narrators": [
+     "Sean Patrick Hopkins"
+    ],
+    "runtime_min": 454
    }
   }
  }
