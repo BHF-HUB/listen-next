@@ -29,8 +29,8 @@
    "now_since": null
   },
   "244969690": {
-   "best": "hold",
-   "now_since": null
+   "best": "now",
+   "now_since": "2026-12-14T19:47:54.941381+00:00"
   },
   "242082631": {
    "best": "now",
@@ -125,8 +125,8 @@
    "now_since": null
   },
   "244206039": {
-   "best": "hold",
-   "now_since": null
+   "best": "now",
+   "now_since": "2026-12-14T19:48:08.270369+00:00"
   },
   "56783258": {
    "best": "now",
@@ -190,7 +190,7 @@
   },
   "218695909": {
    "best": "hold",
-   "now_since": "2026-12-09T19:30:05.313674+00:00"
+   "now_since": null
   },
   "241126110": {
    "best": "buy",
@@ -302,7 +302,7 @@
   },
   "902": {
    "best": "hold",
-   "now_since": "2026-12-14T08:57:52.020880+00:00"
+   "now_since": null
   },
   "15818107": {
    "best": "now",
