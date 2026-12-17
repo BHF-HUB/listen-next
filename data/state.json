@@ -189,8 +189,8 @@
    "now_since": null
   },
   "218695909": {
-   "best": "hold",
-   "now_since": null
+   "best": "now",
+   "now_since": "2026-12-17T19:08:23.356965+00:00"
   },
   "241126110": {
    "best": "buy",
@@ -357,8 +357,8 @@
    "now_since": null
   },
   "39999": {
-   "best": "hold",
-   "now_since": null
+   "best": "now",
+   "now_since": "2026-12-17T19:08:44.249222+00:00"
   },
   "34066798": {
    "best": "now",
