@@ -302,7 +302,7 @@
   },
   "902": {
    "best": "hold",
-   "now_since": "2026-12-31T06:52:06.667352+00:00"
+   "now_since": null
   },
   "15818107": {
    "best": "now",
@@ -369,8 +369,8 @@
    "now_since": null
   },
   "18143977": {
-   "best": "hold",
-   "now_since": null
+   "best": "now",
+   "now_since": "2027-01-01T07:17:26.425193+00:00"
   },
   "19063": {
    "best": "now",
